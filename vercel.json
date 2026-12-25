@@ -1,4 +1,4 @@
 {
-  "regions": ["hnd1"],
+  "regions": ["icn1"],
   "crons": [{ "path": "/api/keepalive", "schedule": "0 3 * * *" }]
 }
