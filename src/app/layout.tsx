@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Link from "next/link";
+import { Analytics } from "@vercel/analytics/next";
 import { GlobalSearch } from "@/components/GlobalSearch";
 import { NavLinks } from "@/components/NavLinks";
 import { MODE_SCRIPT, StatsModeProvider, StatsModeRow, StatsModeSwitch } from "@/components/StatsMode";
@@ -85,6 +86,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
             </div>
           </footer>
         </StatsModeProvider>
+        <Analytics />
       </body>
     </html>
   );
