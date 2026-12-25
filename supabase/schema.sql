@@ -111,3 +111,9 @@ create policy "site_settings: admin update" on public.site_settings
 drop policy if exists "site_settings: admin delete" on public.site_settings;
 create policy "site_settings: admin delete" on public.site_settings
   for delete using (public.is_admin());
+
+-- 5. Quyền truy cập qua API. Project Supabase mới không tự cấp nữa; dòng nào được đọc / sửa vẫn do các policy ở trên quyết định
+grant usage on schema public to anon, authenticated;
+grant select on public.builds, public.site_settings to anon, authenticated;
+grant insert, update, delete on public.builds, public.site_settings to authenticated;
+grant select on public.admins to authenticated;
