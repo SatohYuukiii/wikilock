@@ -1,5 +1,5 @@
 // Quét bản dịch + tooltip trên web đang chạy: chữ tiếng Anh còn sót, biến chưa điền, số bất thường.
-// Cách dùng: chạy `npm run dev` rồi `npm run check:vi` (đổi địa chỉ: BASE=https://buildlock.vercel.app npm run check:vi).
+// Cách dùng: chạy `npm run dev` rồi `npm run check:vi` (đổi địa chỉ: BASE=https://wikilock.vercel.app npm run check:vi).
 // Câu tiếng Anh tìm được ghi vào check-vi-todo.json để dịch thêm trong src/data/vi-extra.json.
 import fs from "node:fs";
 const BASE = process.env.BASE ?? "http://localhost:3000";

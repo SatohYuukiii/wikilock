@@ -1,4 +1,4 @@
--- Deadlock Builds — schema cho Supabase
+-- Wikilock — schema cho Supabase
 -- Chạy toàn bộ file này trong Supabase Dashboard → SQL Editor → New query → Run.
 -- Có thể chạy lại nhiều lần (idempotent).
 

@@ -136,7 +136,7 @@ export function rowsOf(t: Table): Row[] {
 }
 
 /** Bản web đang chạy, nơi đọc các file tĩnh (chạy thử trên máy có thể trỏ sang chỗ khác bằng biến TABLES_URL) */
-const SITE = process.env.TABLES_URL ?? process.env.NEXT_PUBLIC_SITE_URL ?? "https://buildlock.vercel.app";
+const SITE = process.env.TABLES_URL ?? process.env.NEXT_PUBLIC_SITE_URL ?? "https://wikilock.vercel.app";
 
 /**
  * Đọc một JSON tĩnh trên bản web đang chạy; null khi chưa có hoặc lỗi mạng.

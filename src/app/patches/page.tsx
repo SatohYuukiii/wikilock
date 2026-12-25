@@ -12,7 +12,7 @@ export const revalidate = 86400;
 export const maxDuration = 60;
 
 const DESC = "Ghi chú cập nhật Deadlock: tướng, trang bị được tăng / giảm sức mạnh và các thay đổi chung.";
-export const metadata: Metadata = { title: "Cập nhật", description: DESC, openGraph: og("/patches", "Cập nhật · Deadlock Builds", DESC) };
+export const metadata: Metadata = { title: "Cập nhật", description: DESC, openGraph: og("/patches", "Cập nhật · Wikilock", DESC) };
 
 export default async function PatchesPage() {
   const [patches, heroes] = await Promise.all([getPatchList(), getHeroes()]);

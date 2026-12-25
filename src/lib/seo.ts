@@ -6,10 +6,10 @@ import type { Metadata } from "next";
  */
 export const og = (url: string, title?: string, description?: string): Metadata["openGraph"] => ({
   type: "website",
-  siteName: "Deadlock Builds",
+  siteName: "Wikilock",
   locale: "vi_VN",
   url,
   title,
   description,
-  images: [{ url: "/opengraph-image.jpg", width: 616, height: 353, alt: "Deadlock Builds" }],
+  images: [{ url: "/opengraph-image.jpg", width: 616, height: 353, alt: "Wikilock" }],
 });

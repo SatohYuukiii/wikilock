@@ -1,4 +1,4 @@
-# Deadlock Builds
+# Wikilock
 
 Website chia sẻ build đồ và thứ tự nâng skill cho các tướng **Deadlock**. Chỉ admin mới được tạo, sửa và xoá build; người xem không cần đăng nhập.
 
@@ -70,12 +70,12 @@ npm run dev                          # http://localhost:3000
 
 ```powershell
 gh auth login
-gh repo create nguyenducshuy/deadlock-builds --public --source . --push
+gh repo create SatohYuukiii/wikilock --public --source . --push
 ```
 
 ## 4. Deploy lên Vercel
 
-1. Vào [vercel.com/new](https://vercel.com/new) và import repo `nguyenducshuy/deadlock-builds`.
+1. Vào [vercel.com/new](https://vercel.com/new) và import repo `SatohYuukiii/wikilock`.
 2. Mở **Environment Variables** và thêm:
    - `NEXT_PUBLIC_SUPABASE_URL`
    - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`

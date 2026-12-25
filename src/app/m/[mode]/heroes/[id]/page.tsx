@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description: hero?.role,
-    openGraph: hero ? og(heroPath(hero.name), `${title} · Deadlock Builds`, hero.role) : undefined,
+    openGraph: hero ? og(heroPath(hero.name), `${title} · Wikilock`, hero.role) : undefined,
   };
 }
 

@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const desc = [p.nerf && `${p.nerf} giảm sức mạnh`, p.adjust && `${p.adjust} điều chỉnh`, p.buff && `${p.buff} tăng sức mạnh`, p.general && `${p.general} thay đổi chung`]
     .filter(Boolean)
     .join(" · ");
-  return { title: p.title, description: desc || p.snippet, openGraph: og(`/patches/${p.slug}`, `${p.title} · Deadlock Builds`, desc || p.snippet) };
+  return { title: p.title, description: desc || p.snippet, openGraph: og(`/patches/${p.slug}`, `${p.title} · Wikilock`, desc || p.snippet) };
 }
 
 export default async function PatchPage({ params }: Props) {

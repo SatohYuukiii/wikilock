@@ -23,10 +23,10 @@ const radiance = localFont({
 
 export const metadata: Metadata = {
   // Domain chính: ảnh card (og:image) cần đường dẫn tuyệt đối đúng domain này
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://buildlock.vercel.app"),
-  title:{ default: "Deadlock Builds", template: "%s · Deadlock Builds" },
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://wikilock.vercel.app"),
+  title:{ default: "Wikilock", template: "%s · Wikilock" },
   description: "Build đồ, thứ tự nâng kỹ năng và thông số trang bị cho các tướng Deadlock.",
-  openGraph: og("/", "Deadlock Builds", "Build đồ, thứ tự nâng kỹ năng và thông số trang bị cho các tướng Deadlock."),
+  openGraph: og("/", "Wikilock", "Build đồ, thứ tự nâng kỹ năng và thông số trang bị cho các tướng Deadlock."),
 };
 
 // Không đọc cookie ở đây: chỉ cần một chỗ đọc là mọi trang thành trang động, máy chủ phải dựng lại từ đầu mỗi lần mở
@@ -46,14 +46,14 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
           </a>
           <header className="sticky top-0 z-30 border-b border-white/5 bg-ink/75 backdrop-blur-xl">
             <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-1.5 px-2 min-[375px]:gap-2 min-[375px]:px-3 sm:h-16 sm:gap-4 sm:px-4">
-              <Link href="/" className="group flex shrink-0 items-center gap-2.5 max-[359px]:hidden" aria-label="Deadlock Builds — trang chủ">
+              <Link href="/" className="group flex shrink-0 items-center gap-2.5 max-[359px]:hidden" aria-label="Wikilock — trang chủ">
                 <span className="grid h-9 w-9 place-items-center rounded-lg bg-gradient-to-br from-gold to-gold-dim text-on-gold shadow-[0_0_20px_-4px_rgba(216,179,106,0.6)]">
                   <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden>
                     <path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 4.2 5 2.8v6l-5 2.8-5-2.8V9l5-2.8Z" fill="currentColor" />
                   </svg>
                 </span>
                 <span className="hidden font-logo text-lg leading-none text-white min-[420px]:inline">
-                  Deadlock <span className="text-gold">Builds</span>
+                  Wiki<span className="text-gold">lock</span>
                 </span>
               </Link>
               <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">

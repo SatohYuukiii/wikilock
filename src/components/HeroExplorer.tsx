@@ -344,7 +344,7 @@ export function HeroExplorer({
         const data = await load(id);
         setPayload(data);
         // Tiêu đề tab giống khi mở thẳng /heroes/[id]
-        document.title = `Build ${data.detail.hero.name} · Deadlock Builds`;
+        document.title = `Build ${data.detail.hero.name} · Wikilock`;
       } catch {
         window.location.href = path;
       } finally {

@@ -15,7 +15,7 @@ const ITEMS = {
 const text = (h) => h.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#8201;|&nbsp;/g, " ").replace(/\s+/g, " ").trim();
 const out = { source: "deadlock.wiki", fetched: new Date().toISOString().slice(0, 10), items: {} };
 for (const [cls, page] of Object.entries(ITEMS)) {
-  const html = await (await fetch(`https://deadlock.wiki/${page}`, { headers: { "User-Agent": "Mozilla/5.0 (deadlock-builds buildup script)" } })).text();
+  const html = await (await fetch(`https://deadlock.wiki/${page}`, { headers: { "User-Agent": "Mozilla/5.0 (wikilock buildup script)" } })).text();
   const at = html.indexOf("Buildup Per Bullet");
   if (at < 0) {
     console.warn("không thấy bảng:", page);

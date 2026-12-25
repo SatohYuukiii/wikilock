@@ -12,6 +12,6 @@ jobs:
     timeout-minutes: 3
     steps:
       - run: |
-          curl -s -o /dev/null -w "patches %{http_code}\n" https://buildlock.vercel.app/patches
+          curl -s -o /dev/null -w "patches %{http_code}\n" https://wikilock.vercel.app/patches
           sleep 30
-          curl -s -o /dev/null -w "patches %{http_code}\n" https://buildlock.vercel.app/patches
+          curl -s -o /dev/null -w "patches %{http_code}\n" https://wikilock.vercel.app/patches

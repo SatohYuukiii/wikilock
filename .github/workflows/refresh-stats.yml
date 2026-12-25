@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SITE: https://buildlock.vercel.app
+  SITE: https://wikilock.vercel.app
   # Chế độ trận đang bật, khớp ENABLED ở src/lib/statsMode.ts. PARTS: luôn cần Thường và Rank để cộng ra "Tất cả" (bật Phantom+ thì thêm phantom)
   MODES: all
   PARTS: unranked ranked

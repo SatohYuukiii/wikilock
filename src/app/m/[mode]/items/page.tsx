@@ -13,7 +13,7 @@ export const revalidate = 86400;
 export const maxDuration = 60;
 
 const DESC = "Toàn bộ trang bị trong shop Deadlock kèm thông số.";
-export const metadata: Metadata = { title: "Trang bị", description: DESC, openGraph: og("/items", "Trang bị · Deadlock Builds", DESC) };
+export const metadata: Metadata = { title: "Trang bị", description: DESC, openGraph: og("/items", "Trang bị · Wikilock", DESC) };
 
 export default async function ItemsPage({ params }: { params: Promise<{ mode: string }> }) {
   const mode = parseStatsMode((await params).mode);
