@@ -66,7 +66,7 @@ export async function onLiveSite<T>(list: T[], pathOf: (x: T) => string, version
 
 /**
  * Nội dung route JSON kiểu này. `path`: đường dẫn của chính nó; `maxAge`: đúng bằng revalidate của route; `version`: đổi cấu trúc JSON thì tăng.
- * Lúc build không chép được thì tính tại chỗ, nhưng chỉ sống 1 phút (tab Cập nhật: lúc build không nhờ AI dịch).
+ * Lúc build không chép được thì tính tại chỗ; có key AI thì chỉ sống 1 phút (tab Cập nhật: lúc build không nhờ AI dịch).
  * Đừng trả mã lỗi lúc build: chỉ cần một đường dẫn lỗi là Next không coi cả route là file tĩnh nữa, lần mở nào cũng phải tính lại.
  */
 export async function slowJson(path: string, maxAge: number, make: () => Promise<unknown>, version = 1): Promise<Response> {
@@ -79,6 +79,6 @@ export async function slowJson(path: string, maxAge: number, make: () => Promise
     return reply(live.data, live.at);
   }
   const data = await make();
-  if (building) await expireIn(60);
+  if (building && process.env.GEMINI_API_KEY?.trim()) await expireIn(60);
   return reply(data, Math.floor(Date.now() / 1000));
 }

@@ -181,8 +181,8 @@ export async function aiTranslate(slug: string, lines: AiLine[], ctx: AiContext,
   if (building) {
     const live = (await readSite(`/api/patch-ai/${slug}`))?.data as Record<string, string> | undefined;
     for (const l of lines) if (live?.[l.text]) out.set(l.text, live[l.text]);
-    // Còn thiếu câu nào thì trang chỉ sống 1 phút, dựng lại trên web mới đủ
-    if (out.size < lines.length) await expireIn(60);
+    // Còn thiếu câu nào thì trang chỉ sống 1 phút, dựng lại trên web mới đủ (không có key thì dựng lại cũng vậy)
+    if (out.size < lines.length && process.env.GEMINI_API_KEY?.trim()) await expireIn(60);
     return out.size ? out : null;
   }
   const chunks: AiLine[][] = [];

@@ -325,7 +325,7 @@ function refreshAnalytics(key: string, path: string, mode: StatsMode): Promise<u
   job = (async () => {
     try {
       const table = tableOf(path);
-      const data = table ? await tableRows(table, mode) : await (await fetchAnalytics(path, mode, { next: { revalidate: 6 * 3600 } })).json();
+      const data = table ? await tableRows(table, mode) : await (await fetchAnalytics(path, mode, { next: { revalidate: 86400 } })).json();
       memory.set(key, { at: Date.now(), data });
       failedAt.delete(key);
       return data;

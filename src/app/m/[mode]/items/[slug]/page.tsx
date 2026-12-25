@@ -12,9 +12,9 @@ import { requireData } from "@/lib/staticBuild";
 import { parseStatsMode } from "@/lib/statsMode";
 import { upgradeLine } from "@/lib/upgradeTree";
 
-// Trang tĩnh, dựng khi có người mở lần đầu; quá 3 ngày thì lượt mở kế tiếp làm mới ở nền (khoảng 240 trang, dày hơn là dễ vượt hạn mức ghi file của Vercel)
+// Trang tĩnh, dựng khi có người mở lần đầu; quá 7 ngày thì lượt mở kế tiếp làm mới ở nền (khoảng 240 trang, dày hơn là dễ vượt hạn mức ghi file của Vercel)
 export const dynamic = "force-static";
-export const revalidate = 259200;
+export const revalidate = 604800;
 export const maxDuration = 60;
 
 type Props = { params: Promise<{ mode: string; slug: string }> };

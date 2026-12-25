@@ -98,7 +98,7 @@ const cells = (list: unknown[], starting: Raw, weapon: Raw, scaling: Raw = {}): 
 
 /** Có ảnh này không. Nhớ cả câu trả lời "không có" (cache fetch chỉ nhớ khi có), nếu không lần dựng trang nào cũng phải hỏi lại */
 const imageExists = unstable_cache(async (url: string) => (await fetch(url, { method: "HEAD", cache: "no-store" })).ok, ["image-exists-v1"], {
-  revalidate: 86400,
+  revalidate: 604800,
 });
 
 /** Ảnh tướng tách nền cỡ lớn: images/heroes/<tên>.webp (31/42 tướng có), không thì ảnh "gloat" */

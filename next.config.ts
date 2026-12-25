@@ -6,11 +6,11 @@ const MODE_PAGES = ["/", "/meta", "/tool", "/items", "/items/:slug", "/heroes/:i
 
 const nextConfig: NextConfig = {
   images: {
-    // Ảnh game từ deadlock-api: Vercel thu nhỏ đúng cỡ hiển thị và đổi sang AVIF/WebP
+    // Ảnh game từ deadlock-api: Vercel thu nhỏ và đổi sang WebP. Chỉ một định dạng: thêm AVIF là mỗi ảnh tính hai lượt vào hạn mức 5.000 lượt đổi ảnh / tháng
     remotePatterns: [{ protocol: "https", hostname: "assets-bucket.deadlock-api.com", pathname: "/assets-api-res/**" }],
-    formats: ["image/avif", "image/webp"],
-    // Ảnh game hầu như không đổi → cache lâu (31 ngày)
-    minimumCacheTTL: 2678400,
+    formats: ["image/webp"],
+    // Ảnh game hầu như không đổi → cache 1 năm (hết hạn là phải đổi lại, tính thêm lượt)
+    minimumCacheTTL: 31536000,
     deviceSizes: [640, 1080, 1920],
     imageSizes: [64, 96, 128, 256, 384, 640],
     qualities: [60, 75],

@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { publicPath } from "@/lib/statsMode";
+import { HoverLink } from "./HoverLink";
 import { useModePending } from "./StatsMode";
 
 const LINKS = [
@@ -29,7 +29,8 @@ export function NavLinks() {
       {LINKS.map((l) => {
         const active = l.match(pathname);
         return (
-          <Link
+          // Rê chuột / chạm mới tải trước: <Link> thường tải cả 4 trang kia ở mỗi lượt mở web, riêng Meta đã rất nặng
+          <HoverLink
             key={l.href}
             href={l.href}
             aria-current={active ? "page" : undefined}
@@ -38,7 +39,7 @@ export function NavLinks() {
             }`}
           >
             {l.label}
-          </Link>
+          </HoverLink>
         );
       })}
     </nav>

@@ -14,6 +14,6 @@ export async function GET(req: Request) {
   if (ally.some((id) => enemy.includes(id))) return Response.json({ error: "Một tướng không thể ở cả hai bên" }, { status: 400 });
   const lanes = await getLaneVs(ally.sort((a, b) => a - b), enemy.sort((a, b) => a - b), parseStatsMode(sp.get("mode")));
   if (!lanes) return Response.json({ error: "Không tải được số liệu từ deadlock-api" }, { status: 502 });
-  // Số liệu đổi chậm: cache ở CDN 1 giờ (deadlock-api cũng cache 1 giờ)
-  return Response.json({ lanes }, { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=21600" } });
+  // Số liệu đổi chậm: cache ở CDN 24 giờ
+  return Response.json({ lanes }, { headers: { "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=259200" } });
 }

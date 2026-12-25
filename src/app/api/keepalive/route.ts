@@ -22,13 +22,14 @@ export async function GET(req: Request) {
   // Dịch dần mọi bản, từ mới nhất đổ về; phần đã dịch nằm sẵn trong cache nên lượt sau đi tiếp được xa hơn.
   // Dừng trước giới hạn thời gian của hàm, phần dở dang tiếp tục ở nền / lượt sau.
   const start = Date.now();
-  const pages = patches.filter((p) => p.hasPage);
+  // Không có key AI thì không có gì để dịch, khỏi đọc lại cả chục bản mỗi ngày
+  const pages = process.env.GEMINI_API_KEY?.trim() ? patches.filter((p) => p.hasPage) : [];
   let visited = 0;
   for (const p of pages) {
     if (Date.now() - start > 35_000) break;
     await getPatch(p.slug).catch(() => null);
     visited++;
   }
-  const latest = pages[0];
+  const latest = patches.find((p) => p.hasPage);
   return Response.json({ ok: true, supabase: builds !== null && builds.length > 0, latestPatch: latest?.slug ?? null, visited, total: pages.length });
 }

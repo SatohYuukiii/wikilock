@@ -35,5 +35,5 @@ export const heroBuildsTag = (heroId: number) => `builds-hero-${heroId}`;
 export const getHeroBuilds = (heroId: number): Promise<Build[]> =>
   unstable_cache(() => fetchPublishedBuilds({ heroId }), ["hero-builds-v1", String(heroId)], {
     tags: [heroBuildsTag(heroId)],
-    revalidate: 86400,
+    revalidate: 604800,
   })();

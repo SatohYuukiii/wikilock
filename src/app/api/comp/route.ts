@@ -16,6 +16,6 @@ export async function GET(req: Request) {
   if (!comp) return Response.json({ error: "Không tải được số liệu từ deadlock-api" }, { status: 502 });
   // Thiếu số liệu ở ô nào đó (nguồn lỗi tạm): không giữ, lần sau hỏi lại
   if (comp.partial) return Response.json(comp, { headers: { "Cache-Control": "no-store" } });
-  // Số liệu đổi chậm: cache ở CDN 1 giờ (deadlock-api cũng cache 1 giờ)
-  return Response.json(comp, { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=21600" } });
+  // Số liệu đổi chậm: cache ở CDN 24 giờ
+  return Response.json(comp, { headers: { "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=259200" } });
 }

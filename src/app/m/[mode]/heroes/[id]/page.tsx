@@ -8,9 +8,9 @@ import { heroPath, heroSlug } from "@/lib/slug";
 import { requireData } from "@/lib/staticBuild";
 import { parseStatsMode } from "@/lib/statsMode";
 
-// Trang tĩnh: mở là có ngay, quá 24 giờ (nhịp của các bảng số liệu) thì lượt mở kế tiếp làm mới ở nền
+// Trang tĩnh: mở là có ngay, quá 3 ngày (nhịp của các bảng số liệu) thì lượt mở kế tiếp làm mới ở nền
 export const dynamic = "force-static";
-export const revalidate = 86400;
+export const revalidate = 259200;
 export const maxDuration = 60;
 
 type Props = { params: Promise<{ mode: string; id: string }> };
