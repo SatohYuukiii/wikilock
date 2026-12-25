@@ -1,14 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { TOP_ORDERS, type AbilityMaxBoard, type AbilityMaxMode } from "@/lib/abilityMaxTypes";
+import { TOP_ORDERS, type AbilityMaxBoard } from "@/lib/abilityMaxTypes";
 import { img } from "@/lib/img";
 import type { Item } from "@/lib/types";
+import { STATS_MODES, type StatsMode } from "@/lib/statsMode";
 import { useStatsMode } from "./StatsMode";
 
 // Chỉ tải khi mở tab Kỹ năng, mỗi chế độ một lần (server phải tải cả chục MB từ deadlock-api ở lần đầu)
 const cache = new Map<string, Promise<AbilityMaxBoard>>();
-function loadBoard(heroId: number, mode: AbilityMaxMode) {
+function loadBoard(heroId: number, mode: StatsMode) {
   const key = `${heroId}:${mode}`;
   let p = cache.get(key);
   if (!p) {
@@ -87,24 +88,22 @@ function Board({ title, data, abilities }: { title: string; data: AbilityMaxBoar
   );
 }
 
-/** "Thứ tự nâng tối đa kỹ năng": tỉ lệ chọn và tỉ lệ thắng, đánh thường / đánh rank */
+/** "Thứ tự nâng tối đa kỹ năng": tỉ lệ chọn và tỉ lệ thắng theo chế độ trận đang xem */
 export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilities: Item[] }) {
-  // Chế độ trận trên thanh đầu trang: Tất cả = cả hai bảng, Thường / Rank = chỉ tải và hiện một bảng
-  const statsMode = useStatsMode();
-  const boards: AbilityMaxMode[] = statsMode === "all" ? ["unranked", "ranked"] : [statsMode];
-  const want = boards.map((b) => `${heroId}:${b}`).join(",");
-  const [data, setData] = useState<{ key: string; v: AbilityMaxBoard[] } | null>(null);
+  const mode = useStatsMode();
+  const want = `${heroId}:${mode}`;
+  const [data, setData] = useState<{ key: string; v: AbilityMaxBoard } | null>(null);
   const [error, setError] = useState(false);
   useEffect(() => {
     let alive = true;
     setError(false);
-    Promise.all(want.split(",").map((k) => k.split(":")).map(([h, m]) => loadBoard(Number(h), m as AbilityMaxMode)))
-      .then((v) => alive && setData({ key: want, v }))
+    loadBoard(heroId, mode)
+      .then((v) => alive && setData({ key: `${heroId}:${mode}`, v }))
       .catch(() => alive && setError(true));
     return () => {
       alive = false;
     };
-  }, [want]);
+  }, [heroId, mode]);
 
   const d = data?.key === want ? data.v : null;
   return (
@@ -116,17 +115,9 @@ export function HeroAbilityMax({ heroId, abilities }: { heroId: number; abilitie
       {error ? (
         <p className="text-sm text-text/60">Không tải được số liệu. Hãy thử lại sau.</p>
       ) : !d ? (
-        <div className={`grid gap-3 ${boards.length > 1 ? "md:grid-cols-2" : ""}`} aria-busy>
-          {boards.map((i) => (
-            <div key={i} className="h-[340px] animate-pulse rounded-xl bg-white/[0.03]" />
-          ))}
-        </div>
+        <div className="h-[340px] animate-pulse rounded-xl bg-white/[0.03]" aria-busy />
       ) : (
-        <div className={`grid gap-3 ${boards.length > 1 ? "md:grid-cols-2" : ""}`}>
-          {boards.map((b, i) => (
-            <Board key={b} title={b === "ranked" ? "Đánh rank" : b === "phantom" ? "Đánh rank, Phantom+" : "Đánh thường"} data={d[i]} abilities={abilities} />
-          ))}
-        </div>
+        <Board title={STATS_MODES.find((m) => m.id === mode)?.label ?? ""} data={d} abilities={abilities} />
       )}
     </div>
   );

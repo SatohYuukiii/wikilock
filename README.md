@@ -18,7 +18,7 @@ Website chia sẻ build đồ và thứ tự nâng skill cho các tướng **Dea
 | `/patches` | Ghi chú cập nhật đã dịch |
 | `/login`, `/admin` | Đăng nhập và danh sách mọi build (bản nháp / công khai) |
 | `/api/heroes/[id]/data/[mode]`, `/api/items`… | Dữ liệu JSON cho màn chọn tướng và các tab (file tĩnh) |
-| `/api/tables/[name]/[mode]` | Bảng số liệu trận chung của cả web (file tĩnh, làm mới mỗi 12 giờ) |
+| `/api/tables/[name]/[mode]` | Bảng số liệu trận chung của cả web (file tĩnh, làm mới mỗi 24 giờ) |
 
 - `supabase/schema.sql`: tạo bảng `builds`, `admins` và các policy bảo mật
 - `src/lib/deadlock.ts`: đọc dữ liệu từ deadlock-api · `tooltip.ts`: dựng tooltip · `heroDetail.ts`: bảng chỉ số tướng
@@ -33,7 +33,7 @@ Website chia sẻ build đồ và thứ tự nâng skill cho các tướng **Dea
 deadlock-api trả một bảng số liệu mất 10–45 giây, nên không trang nào được bắt người xem chờ nó:
 
 1. Mỗi bảng số liệu là một file tĩnh ở `/api/tables`. Trang chỉ đọc các file này.
-2. Trang có số liệu nằm ở `src/app/m/[mode]`, dựng tĩnh sẵn cho cả 3 chế độ trận. Người xem vẫn mở `/meta`, `/heroes/haze`…; `next.config.ts` chọn bản theo cookie `stats_mode`.
+2. Trang có số liệu nằm ở `src/app/m/[mode]`, dựng tĩnh sẵn cho từng chế độ trận đang bật (`ENABLED` ở `src/lib/statsMode.ts`, hiện chỉ có Tất cả; bật thêm thì nút chọn tự hiện lại). Người xem vẫn mở `/meta`, `/heroes/haze`…; `next.config.ts` chọn bản theo cookie `stats_mode`.
 3. File tĩnh quá hạn thì người xem vẫn nhận ngay bản cũ, web làm mới ở nền. Nguồn lỗi thì giữ bản cũ (`requireData`). GitHub Actions (`refresh-stats.yml`) mở đều đặn để số liệu không bị cũ.
 4. Riêng trang Tool hỏi theo các tướng người xem chọn, không tính sẵn hết được. Phần chỉ cần biết một bên thì đọc bảng `lanes-by-lane`, còn hai bên gặp nhau mới hỏi thẳng deadlock-api (đi hàng riêng trong `analytics.ts`, câu mới nhất trước).
 
@@ -43,7 +43,7 @@ Muốn giữ được như vậy thì khi sửa code:
 - Admin lưu xong chỉ gọi `revalidateTag` với thẻ của đúng phần vừa đổi, không gọi `revalidatePath` (lý do ghi ở `src/app/admin/actions.ts`).
 - Thứ admin hay đổi thì đừng đưa vào mọi trang tướng: bấm một nút là mọi trang phải dựng lại. Cần thì để file riêng rồi tải sau.
 - Thêm cột cho bảng số liệu thì tăng `TABLE_VERSION`; lần build đó phải lấy lại từ nguồn nên lâu hơn khoảng 5 phút.
-- Gói miễn phí của Vercel có hạn mức mỗi tháng (ghi ISR 200.000 đơn vị 8 KB, 4 giờ CPU, 10 GB truyền từ máy chủ), vượt là web bị tạm khoá. Vì vậy trang chỉ làm mới mỗi 12 giờ, link trong bảng dài dùng `HoverLink` (rê chuột mới tải trước) thay cho `<Link>`.
+- Gói miễn phí của Vercel có hạn mức mỗi tháng (ghi ISR 200.000 đơn vị 8 KB, 4 giờ CPU, 10 GB truyền từ máy chủ), vượt là web bị tạm khoá. Vì vậy trang chỉ làm mới mỗi 24 giờ (trang từng món và tab Cập nhật của món: 3 ngày; tab Kỹ năng và từng bản cập nhật cũ: 7 ngày), link trong bảng dài dùng `HoverLink` (rê chuột mới tải trước) thay cho `<Link>`.
 
 ## 1. Cài đặt Supabase
 
@@ -96,7 +96,7 @@ gh repo create nguyenducshuy/deadlock-builds --public --source . --push
 
 ## Ghi chú
 
-- Trang công khai là file tĩnh, quá 12 giờ thì tự làm mới (trang Cập nhật: 1 giờ). Khi admin lưu build, các trang có build đó được làm mới ngay.
+- Trang công khai là file tĩnh, quá 24 giờ thì tự làm mới (trang từng món và tab Cập nhật của món: 3 ngày; tab Kỹ năng và từng bản cập nhật cũ: 7 ngày). Khi admin lưu build, các trang có build đó được làm mới ngay.
 - Thứ tự skill lưu dưới dạng mảng số ô skill (0–3). Mỗi ô tối đa 4 lần, theo thứ tự Mở → T1 → T2 → T3.
 - Khung trang bị lưu trong cột `item_groups`: `{id, name, note, items, x, y, w, h}`, vị trí theo lưới 12 cột, mỗi hàng cao 40px. Build cũ chưa có vị trí sẽ tự xếp 3 khung một hàng.
 - Nếu deadlock-api đổi tên miền, đặt biến `DEADLOCK_ASSETS_URL`.

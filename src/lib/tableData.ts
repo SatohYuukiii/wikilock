@@ -1,6 +1,6 @@
 import { STATS_BASE, eachRow, fetchAnalytics, laneRows, mergeLaneRows, type LaneRow } from "./analytics";
 import { building } from "./staticBuild";
-import type { StatsMode } from "./statsMode";
+import { STATS_MODES, type StatsMode } from "./statsMode";
 import { GAME_STATS, TABLES, readTable, rowsOf, tableUrl, toTable, type Row, type Table } from "./tables";
 
 /** Dựng nội dung các file bảng (/api/tables, /api/lane-days) và đọc bảng khi dựng trang */
@@ -8,9 +8,10 @@ import { GAME_STATS, TABLES, readTable, rowsOf, tableUrl, toTable, type Row, typ
 const DAY = 86400;
 const now = () => Math.floor(Date.now() / 1000);
 
-/** Bảng cộng dồn có file cho các chế độ này; "Tất cả" = cộng Thường và Rank lại (Phantom+ đã nằm trong Rank) */
-export const LANE_MODES = ["unranked", "ranked", "phantom"] as const satisfies readonly StatsMode[];
+/** "Tất cả" = cộng Thường và Rank lại (Phantom+ đã nằm trong Rank) */
 const ALL_PARTS = ["unranked", "ranked"] as const satisfies readonly StatsMode[];
+/** Bảng cộng dồn có file cho các chế độ này: luôn cần Thường và Rank để cộng ra "Tất cả", kể cả khi hai chế độ đó đang tắt */
+export const LANE_MODES: StatsMode[] = [...ALL_PARTS, ...STATS_MODES.map((m) => m.id).filter((m) => m === "phantom")];
 export const LANE_TABLES = Object.keys(TABLES).filter((name) => TABLES[name].daily);
 
 // ---------- Đi đường: cộng dồn theo ngày ----------

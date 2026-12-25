@@ -8,7 +8,7 @@ import { aiTranslate, type AiLine } from "./patchAi";
 import { englishRatio, hasShortEnglish, makeTranslator, type Translator } from "./patchVi";
 import type { Item } from "./types";
 import { heroPath } from "./slug";
-import { requireData } from "./staticBuild";
+import { building, expireIn, requireData } from "./staticBuild";
 
 /**
  * Ghi chú cập nhật của game (Steam / forum qua deadlock-api /v2/patches).
@@ -542,10 +542,18 @@ async function parse(r: Raw, look: Lookup): Promise<Parsed> {
   };
 }
 
+const PATCHES_URL = "https://api.deadlock-api.com/v2/patches";
+const STEAM_URL = "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1422450&count=100&maxlength=0&feeds=steam_community_announcements";
+
+/**
+ * Luôn lấy thẳng từ nguồn (đã có memo): cache fetch vừa làm trang trễ thêm một nhịp, vừa kéo hạn của trang giữ 3–7 ngày xuống bằng hạn của nó.
+ */
+const SOURCE: RequestInit = { cache: "no-store" };
+
 /** Tải và phân tích mọi bản (vài trăm KB chữ), giữ 1 phút trong bộ nhớ cho các trang dựng liền nhau. Rỗng khi lỗi */
 const loadAll = memo(async (): Promise<Parsed[]> => {
   try {
-    const res = await fetch("https://api.deadlock-api.com/v2/patches", { next: { revalidate: 3600 } });
+    const res = await fetch(PATCHES_URL, SOURCE);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = (await res.json()) as unknown;
     if (!Array.isArray(data)) return [];
@@ -602,7 +610,7 @@ export async function getPatchList(): Promise<PatchSummary[]> {
 
 /**
  * Câu mà từ điển còn để lẫn nhiều tiếng Anh → nhờ Gemini dịch lại (miễn phí, mỗi bản một lần, có cache).
- * Không có key / lỗi → giữ bản dịch từ điển. Trả về các câu AI đã dịch.
+ * Không có key / lỗi → giữ bản dịch từ điển. Trả về các câu AI đã dịch; `pending`: còn câu chưa dịch xong.
  */
 async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, waitMs?: number, withArticle = true) {
   const changes = [...patch.entities.flatMap((e) => e.groups.flatMap((g) => g.changes)), ...patch.generalTopics.flatMap((t) => t.changes)];
@@ -619,7 +627,7 @@ async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, wai
     if (!lines.has(c.en) && hasShortEnglish(c.vi)) more.set(c.en, { text: c.en, dropNumbers: Boolean(c.to) });
     c.notesEn.forEach((n, i) => !lines.has(n) && hasShortEnglish(c.notes[i] ?? n) && more.set(n, { text: n, dropNumbers: false }));
   }
-  if (!lines.size && !more.size) return null;
+  if (!lines.size && !more.size) return { ai: null, pending: false };
   const look = await getLookup();
   const ctx = {
     glossary: { ...vi.labelsEn, ...viExtra.labels },
@@ -628,7 +636,8 @@ async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, wai
   };
   const parts = await Promise.all([lines, more].map((m) => aiTranslate(patch.slug, [...m.values()], ctx, waitMs)));
   const ai = new Map(parts.flatMap((m) => [...(m ?? [])]));
-  if (!ai.size) return null;
+  const pending = Boolean(process.env.GEMINI_API_KEY?.trim()) && [...lines.keys(), ...more.keys()].some((k) => !ai.has(k));
+  if (!ai.size) return { ai: null, pending };
   for (const b of article) {
     const v = b.t !== "img" && ai.get(b.text);
     if (v) Object.assign(b, { text: v, en: b.text });
@@ -639,11 +648,13 @@ async function translateWithAi(patch: Patch, abilityVi: Map<string, string>, wai
     if (v) c.vi = c.from && c.to ? v.replace(` từ ${c.from} lên ${c.to}`, "").replace(` từ ${c.from} xuống ${c.to}`, "").replace(` từ ${c.from} đến ${c.to}`, "") : v;
     c.notes = c.notesEn.map((n, i) => ai.get(n) ?? c.notes[i]);
   }
-  return ai;
+  return { ai, pending };
 }
 
+type FullPatch = { patch: Patch; newer: PatchSummary | null; older: PatchSummary | null; ai: Record<string, string>; pending: boolean };
+
 /** Một bản cập nhật kèm bản trước / sau (để chuyển trang). Giữ 1 phút trong bộ nhớ: lịch sử của mỗi tướng / trang bị cần tới cả chục bản */
-export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number; article?: boolean } = {}): Promise<{ patch: Patch; newer: PatchSummary | null; older: PatchSummary | null; ai: Record<string, string> } | null> => {
+export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number; article?: boolean } = {}): Promise<FullPatch | null> => {
   const all = await allPatches();
   const i = all.findIndex((p) => p.slug === slug && p.hasPage);
   if (i < 0) return null;
@@ -683,7 +694,7 @@ export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number; art
     for (const e of patch.entities) for (const g of e.groups) g.changes.forEach(swap);
     for (const t of patch.generalTopics) t.changes.forEach(swap);
   }
-  const ai = await translateWithAi(patch, abilityVi, opts.aiWaitMs, opts.article);
+  const { ai, pending } = await translateWithAi(patch, abilityVi, opts.aiWaitMs, opts.article);
   const items = await getShopItems();
   for (const e of patch.entities) if (e.type === "item") e.item = items.find((x) => `i${x.id}` === e.key);
   const list = await getPatchList();
@@ -693,6 +704,7 @@ export const getPatch = memo(async (slug: string, opts: { aiWaitMs?: number; art
     newer: pick(all.slice(0, i).reverse().find((x) => x.hasPage)),
     older: pick(all.slice(i + 1).find((x) => x.hasPage)),
     ai: Object.fromEntries(ai ?? []),
+    pending,
   };
 }, 60_000);
 
@@ -717,27 +729,29 @@ export const getItemPatches = (itemId: number, limit = 40) => getEntityPatches(`
 
 async function getEntityPatches(key: string, limit: number): Promise<HeroPatch[]> {
   const list = (await getPatchList()).filter((p) => p.hasPage && (p.heroKeys.includes(key) || p.itemKeys.includes(key))).slice(0, limit);
+  let pending = false;
   const out = await Promise.all(
     list.map(async (s) => {
       // Nhiều bản cùng lúc: chỉ chờ dịch AI ngắn (bản đã dịch lấy từ cache), phần chưa dịch chạy tiếp ở nền
       const r = await getPatch(s.slug, { aiWaitMs: 2500, article: false }).catch(() => null);
+      pending ||= Boolean(r?.pending);
       const entity = r?.patch.entities.find((e) => e.key === key);
       return entity ? { slug: s.slug, title: s.title, date: s.date, kind: s.kind, entity } : null;
     }),
   );
+  // Còn câu AI chưa dịch xong thì hôm sau dựng lại để lấy nốt, đừng để nguyên tới hết hạn của tab
+  if (pending) await expireIn(86400);
   return out.filter((x): x is HeroPatch => x !== null);
 }
 
 /** Thông báo trên Steam (có đủ nội dung các bản cũ), đổi BBCode → HTML giống deadlock-api */
 async function steamNews(): Promise<Raw[]> {
   try {
-    const res = await fetch(
-      "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1422450&count=100&maxlength=0&feeds=steam_community_announcements",
-      { next: { revalidate: 3600 } },
-    );
+    const res = await fetch(STEAM_URL, SOURCE);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const json = (await res.json()) as { appnews?: { newsitems?: Raw[] } };
     const items = json.appnews?.newsitems ?? [];
+    if (!items.length) throw new Error("không có bài nào");
     return items.map((n) => ({
       source: "steam",
       title: str(n.title),
@@ -747,6 +761,8 @@ async function steamNews(): Promise<Raw[]> {
     }));
   } catch (err) {
     console.error("[steam] news lỗi:", err);
+    // Thiếu Steam là mất các bản cũ: web đang chạy thì ném tiếp để trang giữ bản cũ (requireData), lúc build đành dựng thiếu
+    if (!building) throw err;
     return [];
   }
 }

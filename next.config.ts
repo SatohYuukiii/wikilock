@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { STATS_MODE_COOKIE } from "./src/lib/statsMode";
+import { STATS_MODES, STATS_MODE_COOKIE } from "./src/lib/statsMode";
 
 /** Các trang có số liệu: mỗi chế độ trận một bản dựng tĩnh ở src/app/m/[mode] */
 const MODE_PAGES = ["/", "/meta", "/tool", "/items", "/items/:slug", "/heroes/:id"];
@@ -24,7 +24,7 @@ const nextConfig: NextConfig = {
     beforeFiles: MODE_PAGES.flatMap((source) => {
       const page = (mode: string) => `/m/${mode}${source === "/" ? "" : source}`;
       return [
-        ...["ranked", "unranked", "phantom"].map((mode) => ({
+        ...STATS_MODES.map((m) => m.id).filter((mode) => mode !== "all").map((mode) => ({
           source,
           has: [{ type: "cookie" as const, key: STATS_MODE_COOKIE, value: mode }],
           destination: page(mode),

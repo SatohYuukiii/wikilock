@@ -28,8 +28,12 @@ const VI_HEROES = vi.heroes as Record<string, { tags?: string[]; playstyle?: str
  * trang bị lấy qua /items/by-type/upgrade, kỹ năng lấy theo từng tướng.
  */
 const BASE = (process.env.DEADLOCK_ASSETS_URL || "https://api.deadlock-api.com/v1/assets").replace(/\/$/, "");
-/** Bằng nhịp làm mới của trang: đặt ngắn hơn thì mọi trang có dùng cũng phải dựng lại dày theo */
-const REVALIDATE_SECONDS = 43200;
+/**
+ * Dữ liệu game đổi khoá cache theo ngày (`today`), nên trang dựng lại luôn có bản trong ngày. Hạn ghi ở đây phải bằng trang giữ lâu nhất:
+ * đặt ngắn hơn thì trang nào có dùng cũng phải dựng lại dày theo.
+ */
+const REVALIDATE_SECONDS = 604800;
+const today = () => String(Math.floor(Date.now() / 86_400_000));
 
 type Raw = Record<string, unknown>;
 
@@ -57,7 +61,7 @@ async function getJson(path: string, { cacheRaw = true } = {}): Promise<unknown>
   try {
     const res = await fetch(
       `${BASE}${path}`,
-      cacheRaw ? { next: { revalidate: REVALIDATE_SECONDS } } : { cache: "no-store" },
+      cacheRaw ? { headers: { "x-day": today() }, next: { revalidate: REVALIDATE_SECONDS } } : { cache: "no-store" },
     );
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.json();
@@ -203,7 +207,9 @@ const SLOT_ORDER: Record<Slot, number> = { weapon: 0, vitality: 1, spirit: 2 };
 /** Trang bị mua được trong shop */
 // Response gốc ~2,7MB (vượt giới hạn 2MB của fetch cache) → cache kết quả đã rút gọn
 const loadShopItems = unstable_cache(
-  async (): Promise<Item[]> => {
+  // `day` chỉ để đổi khoá cache mỗi ngày
+  async (day: string): Promise<Item[]> => {
+    void day;
     const [raw, movement] = await Promise.all([
       getJson("/items/by-type/upgrade", { cacheRaw: false }),
       loadMovementAbilities(),
@@ -241,7 +247,7 @@ async function loadMovementAbilities(): Promise<AbilityRef[]> {
 
 export const getShopItems = cache(async (): Promise<Item[]> => {
   try {
-    return await loadShopItems();
+    return await loadShopItems(today());
   } catch (err) {
     console.error("[deadlock-api] getShopItems:", err);
     return [];

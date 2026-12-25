@@ -26,7 +26,7 @@ const readCookie = () => parseStatsMode(document.cookie.match(new RegExp(`(?:^|;
  * Chạy ngay ở đầu trang, trước khi hiện: trang dựng tĩnh chưa biết người xem chọn chế độ nào nên ghi lựa chọn (cookie) vào
  * <html data-mode>, globals.css theo đó hiện đúng nhãn trên nút chọn, không nháy.
  */
-export const MODE_SCRIPT = `document.documentElement.dataset.mode=(document.cookie.match(/(?:^|; )${STATS_MODE_COOKIE}=(ranked|unranked|phantom)/)||[])[1]||"all"`;
+export const MODE_SCRIPT = `document.documentElement.dataset.mode=(document.cookie.match(/(?:^|; )${STATS_MODE_COOKIE}=(${STATS_MODES.map((m) => m.id).join("|")})(?:;|$)/)||[])[1]||"all"`;
 
 /**
  * Giữ chế độ trận cho cả web. Mỗi trang có số liệu được dựng tĩnh sẵn mỗi chế độ một bản (src/app/m/[mode]), cookie quyết định nhận bản nào
@@ -102,7 +102,7 @@ export const useModePending = () => useContext(Ctx).pending;
 /** Điện thoại: nút chọn chế độ nổi ở góc trên phải nội dung (đè lên ảnh tướng / cạnh tiêu đề trang), không chiếm dòng nào. Trên thanh tab dính (z-20), dưới thanh đầu trang (z-30). Trang không có số liệu theo chế độ thì ẩn */
 export function StatsModeRow() {
   const path = publicPath(usePathname());
-  if (/^\/(patches|admin|login)(\/|$)/.test(path)) return null;
+  if (STATS_MODES.length < 2 || /^\/(patches|admin|login)(\/|$)/.test(path)) return null;
   return (
     <div className="relative z-[25] h-0 sm:hidden">
       <StatsModeSwitch className="!absolute right-3 top-3 rounded-lg bg-black/55 backdrop-blur-md" />
@@ -111,7 +111,7 @@ export function StatsModeRow() {
 }
 
 /**
- * Nút chọn chế độ trận: một nút ghi chế độ đang chọn kèm tam giác ▾, bấm mở danh sách 3 lựa chọn.
+ * Nút chọn chế độ trận: một nút ghi chế độ đang chọn kèm tam giác ▾, bấm mở danh sách. Chỉ bật một chế độ (statsMode.ts) thì ẩn.
  * Máy tính / tablet: trên thanh đầu trang, bên phải ô tìm kiếm; điện thoại (thanh đầu trang hết chỗ): dòng
  * mảnh ngay dưới thanh đầu trang.
  */
@@ -132,6 +132,7 @@ export function StatsModeSwitch({ className = "" }: { className?: string }) {
       document.removeEventListener("keydown", onKey);
     };
   }, [open]);
+  if (STATS_MODES.length < 2) return null;
   return (
     <div ref={ref} className={`relative shrink-0 ${className}`}>
       <button

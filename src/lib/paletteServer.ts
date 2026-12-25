@@ -16,7 +16,7 @@ const loadPalette = unstable_cache(
     return cleanPalette(data?.value);
   },
   ["palette-v1"],
-  { tags: [PALETTE_TAG], revalidate: 86400 },
+  { tags: [PALETTE_TAG], revalidate: 604800 },
 );
 
 /**

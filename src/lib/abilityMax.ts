@@ -2,9 +2,8 @@ import { unstable_cache } from "next/cache";
 import { fetchAnalytics, halfway, STATS_BASE } from "./analytics";
 import { getHero, getHeroAbilities } from "./deadlock";
 
-import { TOP_ORDERS, type AbilityMaxBoard, type AbilityMaxMode, type AbilityMaxRow } from "./abilityMaxTypes";
-
-export { ABILITY_MAX_MODES, type AbilityMaxMode } from "./abilityMaxTypes";
+import { TOP_ORDERS, type AbilityMaxBoard, type AbilityMaxRow } from "./abilityMaxTypes";
+import type { StatsMode } from "./statsMode";
 
 /** Mỗi kỹ năng có 4 lần nâng (mở khoá + 3 bậc): lần thứ 4 là lúc nâng tối đa */
 const MAX_POINTS = 4;
@@ -49,7 +48,7 @@ function addRow(groups: Groups, basic: number[], row: string) {
  * phần lớn là mảng giờ nâng) nên đọc theo luồng: cắt từng dòng {…} ngay khi về, chỉ giữ bảng gộp vài chục dòng,
  * không đưa vào cache fetch (giới hạn 2MB).
  */
-async function loadWindow(heroId: number, mode: AbilityMaxMode, basic: number[], from: number, to: number): Promise<Groups> {
+async function loadWindow(heroId: number, mode: StatsMode, basic: number[], from: number, to: number): Promise<Groups> {
   const path = `/ability-order-stats?hero_id=${heroId}&min_matches=1&min_unix_timestamp=${from}&max_unix_timestamp=${to}`;
   const res = await fetchAnalytics(path, mode, { cache: "no-store" }, false);
   const groups: Groups = new Map();
@@ -73,7 +72,7 @@ async function loadWindow(heroId: number, mode: AbilityMaxMode, basic: number[],
 }
 
 /** Như loadWindow, nhưng bận (503) thì chờ rồi thử lại; quá giờ (504) hay vẫn lỗi 5xx thì chia đôi khoảng */
-async function loadWindowSafe(heroId: number, mode: AbilityMaxMode, basic: number[], from: number, to: number): Promise<Groups[]> {
+async function loadWindowSafe(heroId: number, mode: StatsMode, basic: number[], from: number, to: number): Promise<Groups[]> {
   for (let attempt = 0; ; attempt++) {
     try {
       return [await loadWindow(heroId, mode, basic, from, to)];
@@ -92,7 +91,7 @@ async function loadWindowSafe(heroId: number, mode: AbilityMaxMode, basic: numbe
 }
 
 /** Một khoảng 3 ngày đã gộp thành bảng nhỏ (vài chục dòng) để cache được */
-async function windowRows(heroId: number, mode: AbilityMaxMode, basic: number[], from: number, to: number): Promise<AbilityMaxRow[]> {
+async function windowRows(heroId: number, mode: StatsMode, basic: number[], from: number, to: number): Promise<AbilityMaxRow[]> {
   const merged: Groups = new Map();
   for (const part of await loadWindowSafe(heroId, mode, basic, from, to))
     for (const [key, r] of part) {
@@ -104,20 +103,25 @@ async function windowRows(heroId: number, mode: AbilityMaxMode, basic: number[],
   return [...merged.values()];
 }
 
-/** Khoảng đã kết thúc quá 2 ngày (trận về muộn đã đủ) thì số liệu không đổi → cache 7 ngày, lần làm mới sau chỉ tải khoảng đang chạy */
+/**
+ * Khoảng đã kết thúc quá 2 ngày (trận về muộn đã đủ) thì số liệu không đổi → giữ mãi, lần làm mới sau chỉ tải các khoảng mới.
+ * Next lấy cả nội dung hàm (đã rút gọn lúc build) làm khoá → cho hàm một nội dung cố định, khỏi mất cache sau mỗi lần deploy.
+ * Đừng gọi từ trong một unstable_cache khác: lồng nhau thì Next bỏ qua cache ở trong. Đổi cách gộp thì tăng số ở khoá.
+ */
 const SETTLED = 2 * 24 * 3600;
 const settledWindow = unstable_cache(
-  (heroId: number, mode: AbilityMaxMode, basic: number[], from: number, to: number) => windowRows(heroId, mode, basic, from, to),
-  ["ability-max-window-v1"],
-  { revalidate: 7 * 24 * 3600 },
+  Object.assign((heroId: number, mode: StatsMode, basic: number[], from: number, to: number) => windowRows(heroId, mode, basic, from, to), {
+    toString: () => "khoang-da-xong",
+  }),
+  ["ability-max-window-v2"],
+  { revalidate: false },
 );
 
 /**
  * Lấy MỌI chuỗi nâng điểm (min_matches=1, không bỏ chuỗi hiếm) rồi gộp theo thứ tự nâng tối đa.
  * Tải từng khoảng 3 ngày (mỗi trận nằm đúng một khoảng, mốc cố định từ STATS_BASE) rồi cộng dồn.
  */
-async function load(heroId: number, mode: AbilityMaxMode, basic: number[]): Promise<AbilityMaxBoard> {
-  if (basic.length < 4) return { rows: [], total: 0 };
+async function load(heroId: number, mode: StatsMode, basic: number[]): Promise<AbilityMaxBoard> {
   const now = Math.floor(Date.now() / 1000);
   const windows: [number, number][] = [];
   for (let from = STATS_BASE; from <= now; from += WINDOW) windows.push([from, from + WINDOW - 1]);
@@ -149,17 +153,12 @@ async function load(heroId: number, mode: AbilityMaxMode, basic: number[]): Prom
   };
 }
 
-/**
- * Thứ tự nâng tối đa kỹ năng của một chế độ (đánh thường / đánh rank), tách riêng để chỉ tải bảng đang xem.
- * Cùng hạn với file tĩnh /api/heroes/[id]/ability-max/[mode] (cache này nằm ngoài các lần deploy, phòng khi file chưa kịp chép sang).
- */
-export const getAbilityMax = unstable_cache(
-  async (heroId: number, mode: AbilityMaxMode): Promise<AbilityMaxBoard> => {
-    const hero = await getHero(heroId);
-    // Cả 4 kỹ năng: có tướng nâng tối đa chiêu cuối trước
-    const basic = hero ? (await getHeroAbilities(hero)).slice(0, 4).map((a) => a.id) : [];
-    return load(heroId, mode, basic);
-  },
-  ["ability-max-v4"],
-  { revalidate: 7 * 24 * 3600 },
-);
+/** Thứ tự nâng tối đa kỹ năng của một chế độ trận. Kết quả giữ ở file tĩnh /api/heroes/[id]/ability-max/[mode] */
+export async function getAbilityMax(heroId: number, mode: StatsMode): Promise<AbilityMaxBoard> {
+  const hero = await getHero(heroId);
+  // Cả 4 kỹ năng: có tướng nâng tối đa chiêu cuối trước
+  const basic = hero ? (await getHeroAbilities(hero)).slice(0, 4).map((a) => a.id) : [];
+  // Dữ liệu game lỗi tạm thời: đừng giữ bảng rỗng suốt 7 ngày
+  if (basic.length < 4) throw new Error(`Không đủ kỹ năng của tướng ${heroId}`);
+  return load(heroId, mode, basic);
+}

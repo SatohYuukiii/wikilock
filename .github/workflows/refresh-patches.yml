@@ -1,9 +1,9 @@
 name: Làm mới trang cập nhật
 
-# Gọi trang /patches định kỳ để Vercel dựng lại (ISR) và dịch sẵn bản mới nhất, kể cả khi chưa có ai truy cập
+# Gọi trang /patches định kỳ để Vercel dựng lại (quá 24 giờ mới thật sự dựng lại) và dịch sẵn bản mới nhất, kể cả khi chưa có ai truy cập
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "37 */6 * * *"
   workflow_dispatch:
 
 jobs:

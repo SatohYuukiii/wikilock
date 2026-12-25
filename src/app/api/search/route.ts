@@ -6,7 +6,9 @@ import { requireData } from "@/lib/staticBuild";
 import type { Slot } from "@/lib/types";
 
 // Chỉ mục cho ô tìm kiếm chung trên thanh menu — tải khi mở ô tìm kiếm lần đầu
-export const revalidate = 43200;
+// Lúc build có đọc thẳng nguồn (ghi chú cập nhật) nên phải ép tĩnh
+export const dynamic = "force-static";
+export const revalidate = 86400;
 
 export type SearchEntry = {
   kind: "hero" | "item" | "ability" | "patch";

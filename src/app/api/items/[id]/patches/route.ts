@@ -2,9 +2,9 @@ import { getShopItems } from "@/lib/deadlock";
 import { getItemPatches } from "@/lib/patches";
 import { slowJson } from "@/lib/staticBuild";
 
-// Cùng nhịp với trang Cập nhật: bản mới lên trong vòng 1 giờ. Lúc build thì chép từ bản web trước (đã có phần AI dịch, xem slowJson)
+// Làm mới mỗi 3 ngày. Lúc build thì chép từ bản web trước (đã có phần AI dịch, xem slowJson)
 export const dynamic = "force-static";
-export const revalidate = 3600;
+export const revalidate = 259200;
 // Lần đầu có thể phải dịch bản mới (Gemini)
 export const maxDuration = 60;
 

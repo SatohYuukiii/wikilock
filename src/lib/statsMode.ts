@@ -1,12 +1,20 @@
 /** Chế độ trận để tính số liệu: dùng chung server + trình duyệt */
 export type StatsMode = "all" | "unranked" | "ranked" | "phantom";
 
-export const STATS_MODES: { id: StatsMode; label: string; desc: string }[] = [
+/**
+ * Các chế độ đang bật. Tắt bớt để đỡ tốn CPU của Vercel: mỗi chế độ là một bản riêng của mọi trang và bảng số liệu.
+ * Bật lại: thêm "unranked", "ranked", "phantom" vào đây, và sửa MODES trong .github/workflows/refresh-stats.yml.
+ */
+const ENABLED: StatsMode[] = ["all"];
+
+const EVERY_MODE: { id: StatsMode; label: string; desc: string }[] = [
   { id: "all", label: "Tất cả", desc: "trận rank và đánh thường" },
   { id: "unranked", label: "Thường", desc: "trận đánh thường" },
   { id: "ranked", label: "Rank", desc: "trận rank" },
   { id: "phantom", label: "Phantom+", desc: "trận rank từ bậc Phantom trở lên" },
 ];
+/** Chế độ người xem chọn được; chỉ còn một thì nút chọn tự ẩn */
+export const STATS_MODES = EVERY_MODE.filter((m) => ENABLED.includes(m.id));
 
 /** Cookie lưu lựa chọn: next.config.ts đọc cookie này để chọn bản trang đúng chế độ, trình duyệt đọc để hiện nút chọn */
 export const STATS_MODE_COOKIE = "stats_mode";
@@ -27,4 +35,4 @@ export const matchModeOf = (m: StatsMode) => (m === "all" ? "ranked,unranked" : 
 export const PHANTOM_BADGE = 91;
 
 /** "trận rank và đánh thường" / "trận đánh thường" / "trận rank" / "trận rank từ bậc Phantom trở lên" */
-export const statsModeDesc = (m: StatsMode) => STATS_MODES.find((x) => x.id === m)!.desc;
+export const statsModeDesc = (m: StatsMode) => EVERY_MODE.find((x) => x.id === m)!.desc;
