@@ -1,0 +1,453 @@
+{
+ "taken_at": "2026-12-31T06:41:24.844Z",
+ "count": 3,
+ "builds": [
+  {
+   "id": "32366b27-37fa-4884-b193-876d16801e53",
+   "hero_id": 1,
+   "title": "Lướt Đâu Cháy Đó · Tank/AP",
+   "summary": "Infernus lì đòn chạy khắp bản đồ: Lướt Lửa xuyên qua đội hình địch, để lại vệt lửa rồi rút ra, hồi máu và lướt vào lại. Không cần bắn giỏi, chỉ cần quấy liên tục. Ba khung Đi lane, Giữa trận, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Bạn là ngọn lửa chạy loạn. Lướt Lửa là chiêu chính nên được nâng tối đa trước: lướt xuyên qua địch, để lại vệt lửa, quay lại lướt tiếp. Đồ máu, tốc chạy và hút máu phép giúp bạn đứng giữa địch đủ lâu để mọi thứ cháy. Khác lối cầm súng, ở đây bạn gây sát thương bằng chiêu và chỗ đứng, súng chỉ bắn thêm khi rảnh tay.\n\nĐi lane: Extra Health và Extra Regen để trụ lane, Extra Spirit cho chiêu có lực. Sprint Boots chạy nhanh hơn để bắt đầu đi quấy đường khác. Grit bấm lúc bị dồn, có lá chắn mà rút ra. Đừng cố đổi máu, cứ ăn lính an toàn, chờ Lướt Lửa lên bậc 2 rồi hãy quấy.\n\nGiữa trận: Enduring Speed và Spirit Lifesteal là lúc bắt đầu chạy khắp bản đồ: vừa nhanh vừa hồi máu từ lửa. Duration Extender gắn vào Lướt Lửa cho vệt lửa cháy lâu, sau lên Superior Duration để mọi chiêu đều dài hơn. Improved Spirit và Mystic Vulnerability cho lửa đau hơn. Fortitude giúp quấy xong rút về là đầy máu lại.\n\nCuối trận: Leech và Infuser lo hút máu, bấm Infuser ngay lúc lửa đang cháy trên nhiều đứa. Diviner's Kevlar cho lá chắn và sức mạnh phép khi bật Đại Hỏa Hoạn. Witchmail và Juggernaut để tướng phép lẫn tướng súng đều khó hạ bạn. Boundless Spirit cho mọi vết cháy đau hơn.\n\nGiao tranh: Lướt Lửa xuyên qua cụm địch, phun Xăng Cháy rồi chạy vòng quanh cho địch dính vệt lửa. Địch dồn cụm thì bật Đại Hỏa Hoạn và bám theo, hơn 3 giây sau nó mới nổ và không ai ngắt được. Nhắm tướng máu giấy phía sau, đừng đánh tay đôi với đứa trâu. Gần hết máu thì chạy ra chờ hồi rồi vào lại.\n\nNâng kỹ năng: mở Thiêu Đốt và lên bậc 1, mở Lướt Lửa và lên bậc 1, mở Xăng Cháy, Lướt Lửa bậc 2, mở Đại Hỏa Hoạn. Sau đó max Lướt Lửa, Xăng Cháy bậc 1, max Thiêu Đốt, max Xăng Cháy, cuối cùng max Đại Hỏa Hoạn.\nKhông nên mua: món súng (Titanic Magazine, Ricochet, Sharpshooter), vì bạn chạy và lướt suốt, ít khi đứng bắn. Món đổi máu lấy sát thương (Glass Cannon), vì lối này sống nhờ trâu. Món cần một chiêu nổ lớn (Mystic Burst, Tankbuster), vì vệt lửa đốt từng chút một.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 5,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đi lane",
+     "note": "Mua từ trái sang phải. Đi lane trâu, không cần thắng đổi máu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3633614685,
+      968099481,
+      2829638276,
+      3399065363,
+      1672893796
+     ],
+     "itemNotes": {
+      "968099481": "Thêm sức mạnh phép cho Lướt Lửa và Xăng Cháy.",
+      "1672893796": "Khiên ngắn khi bị dồn, giúp lướt vào quấy rồi rút ra an toàn.",
+      "2829638276": "Hồi máu đều đặn, trụ lane lâu mà không phải về. Hợp kiểu đi lane an toàn chờ Lướt Lửa.",
+      "3399065363": "Chạy nhanh hơn khi không bị đánh: Infernus chạy chậm, có món này mới đi quấy được.",
+      "3633614685": "Máu đầu tiên: lane trâu hơn, dám đứng gần ăn lính và Lướt Lửa qua mặt địch."
+     }
+    },
+    {
+     "h": 7,
+     "w": 7,
+     "x": 5,
+     "y": 0,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Cốt lõi của lối: chạy nhanh, đốt dai và tự hồi. Duration Extender gắn vào Lướt Lửa.",
+     "sell": [],
+     "imbue": {
+      "2951612397": 1
+     },
+     "items": [
+      2447176615,
+      7409189,
+      876563814,
+      2081037738,
+      2951612397,
+      3585132399,
+      2717651715
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép, vệt Lướt Lửa và Thiêu Đốt đau hơn. Sau nâng lên Boundless Spirit.",
+      "876563814": "Hồi máu từ sát thương phép (cả lửa cháy), lướt vào đánh lâu không chết.",
+      "2081037738": "Giảm kháng phép của địch, mọi vệt lửa đau hơn.",
+      "2447176615": "Món chính của lối càn: chạy nhanh, khó bị thả diều.",
+      "2717651715": "Kéo dài cả Lướt Lửa lẫn lửa cháy.",
+      "2951612397": "Phù phép vào Lướt Lửa: vệt lửa cháy lâu hơn, chạy vòng quanh địch là cháy liên tục.",
+      "3585132399": "Thêm máu, hồi máu khi ra khỏi giao tranh, quấy xong rút về là đầy lại."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 7,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền thì mua theo thứ tự. Càng về sau càng trâu và càng đốt đau.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      865846625,
+      1797283378,
+      2820116164,
+      2519598785,
+      3028234315,
+      1250307611
+     ],
+     "itemNotes": {
+      "865846625": "Nâng từ Bullet Lifesteal và Spirit Lifesteal: hút máu cả đạn lẫn phép, kèm thêm máu. Đứng giữa vệt lửa mà vẫn hồi.",
+      "1250307611": "Nâng từ Enduring Speed: chạy nhanh hơn, chống làm chậm, đứa nào bắn bạn bị giảm 40% tốc độ bắn. Đúng món cho đứa chạy giữa đội hình địch.",
+      "1797283378": "Nâng từ Spirit Lifesteal: bấm để tăng mạnh hút máu phép và sức mạnh phép trong 7 giây. Bấm khi lửa đang cháy trên nhiều đứa.",
+      "2519598785": "Nâng từ Improved Spirit: thêm 15% sức mạnh phép, có cả máu cộng thêm. Mọi vết cháy đều đau lên.",
+      "2820116164": "Bung Đại Hỏa Hoạn là có khiên và thêm sức mạnh phép, đúng lúc lao vào giữa địch.",
+      "3028234315": "Bị tướng phép dồn thì hồi chiêu nhanh hơn, lướt ra lướt vào liên tục."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 7,
+     "id": "spirit",
+     "name": "Kháng phép",
+     "note": "Khi địch nhiều tướng phép.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      112198670,
+      2163598980
+     ],
+     "itemNotes": {
+      "112198670": "Nâng từ Grit: ăn dồn nhiều sát thương phép trong chốc lát là tự có lá chắn. Rẻ, mua sớm khi lane gặp tướng phép.",
+      "2163598980": "Kháng phép dày, xuống dưới nửa máu thì thêm. Bạn hay vào sâu với ít máu nên rất hợp."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 9,
+     "y": 7,
+     "id": "bullet",
+     "name": "Kháng đạn",
+     "note": "Khi địch nhiều tướng súng.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1235347618,
+      3491236900
+     ],
+     "itemNotes": {
+      "1235347618": "Kháng đạn rẻ, mua sớm khi bị súng ép. Còn trên 65% máu thì bắn cũng đau và nhanh hơn.",
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng của đạn. Đội địch toàn súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 6,
+     "x": 0,
+     "y": 14,
+     "id": "cc",
+     "name": "Sinh tồn - Kháng hiệu ứng",
+     "note": "Khi bị choáng, trói, kéo liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3731635960,
+      3357231760,
+      951866250,
+      3361811174,
+      3270001687
+     ],
+     "itemNotes": {
+      "951866250": "Nâng từ Reactive Barrier: lần tới bị choáng, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu. Không cần bấm.",
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable.",
+      "3270001687": "Bấm để dịch chuyển về phía trước 11m và thêm kháng đạn. Lướt Lửa đang hồi thì dùng món này để thoát hoặc áp sát.",
+      "3357231760": "Nâng từ Debuff Reducer: bấm để miễn choáng, câm lặng, trói, tước vũ khí trong 5,5 giây. Bấm trước khi Lướt Lửa vào, đã bị choáng thì không bấm được.",
+      "3361811174": "Ăn đòn chí mạng thì tạm bất tử 4,5 giây thay vì chết. Vào sâu lỡ tay vẫn có cơ hội Lướt Lửa ra.",
+      "3731635960": "Bấm để xoá mọi hiệu ứng xấu trừ chiêu cuối, kèm hồi máu và tăng tốc chạy. Không bấm được khi đang bị choáng."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 14,
+     "id": "antiheal",
+     "name": "Chống hồi máu",
+     "note": "Khi địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618
+     ],
+     "itemNotes": {
+      "2603935618": "Sát thương phép làm địch giảm 35% hồi máu, vệt lửa quét trúng cả cụm là cả cụm dính. Đứa đang dính mà chết thì bạn được hồi máu."
+     }
+    }
+   ],
+   "ability_order": [
+    2,
+    2,
+    1,
+    1,
+    0,
+    1,
+    3,
+    1,
+    0,
+    2,
+    2,
+    0,
+    0,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-14T20:53:13.383128+00:00",
+   "updated_at": "2026-12-23T12:14:20.387516+00:00"
+  },
+  {
+   "id": "fd34e4cc-c40d-4819-bc8b-bf1290601a6e",
+   "hero_id": 8,
+   "title": "★ McGinnis Trụ Phép · AP",
+   "summary": "McGinnis trụ phép: đặt Trụ Súng Tí Hon giữ chỗ, dựng tường chặn đường rồi dội Loạt Pháo Oanh Tạc, để chiêu làm việc thay súng. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: McGinnis trụ phép đánh bằng chiêu và giữ chỗ. Trụ Súng Tí Hon bắn ra sát thương phép liên tục, nên mọi món kích theo sát thương phép đều chạy suốt: làm chậm, trừ kháng phép, cắt hồi máu. Dựng Tường Tâm Linh chia đôi đội địch, lên bậc 1 thì đứa trúng tường còn ăn thêm sát thương từ bạn. Loạt Pháo Oanh Tạc dội vào chỗ địch bị kẹt. Trụ Y Tế giữ máu cho cả đội khi thủ.\n\nĐi lane: Extra Charge trước để lúc nào cũng có thêm một trụ. Extra Spirit cho trụ bắn đau hơn. Mystic Expansion gắn vào Trụ Súng Tí Hon để trụ với tới địch từ xa. Trophy Collector cho thêm tốc chạy, tầm chiêu và linh hồn qua mỗi lần hỗ trợ. Enchanter's Emblem hợp vì bạn đứng sau trụ, dễ giữ máu cao.\n\nGiữa trận: Rapid Recharge là món làm trụ mọc lên khắp nơi, Duration Extender gắn vào Trụ Súng Tí Hon để trụ đứng lâu hơn. Mystic Slow, Mystic Vulnerability và Healbane đều kích bằng đạn trụ. Compress Cooldown gắn vào Dựng Tường Tâm Linh, sau lên Superior Cooldown cho mọi chiêu. Improved Spirit thêm lực, Reactive Barrier che bạn khi bị khống chế.\n\nCuối trận: Escalating Exposure là món chính: trụ bắn càng lâu, địch ăn phép càng đau. Greater Expansion, Superior Duration và Boundless Spirit cho trụ, tường, pháo rộng hơn, lâu hơn, mạnh hơn. Lightning Scroll để Loạt Pháo Oanh Tạc gây choáng, Spirit Burn thiêu đứa đứng lì trong pháo. Indomitable tự giải khống chế, Transcendent Cooldown lên cuối.\n\nGiao tranh: Đặt trụ ở chỗ địch phải đi qua, đừng dồn hết vào một góc. Dựng Tường Tâm Linh cắt đường rút hoặc tách đứa đi đầu khỏi đội, rồi dội Loạt Pháo Oanh Tạc vào phần bị kẹt. Lúc bắn pháo bạn bị chậm, nên đứng sau trụ và đồng đội. Đội mình tụt máu thì thả Trụ Y Tế ngay chỗ đang đứng đánh.\n\nNâng kỹ năng: mở Trụ Súng Tí Hon và lên bậc 1, mở Trụ Y Tế, mở Dựng Tường Tâm Linh, Trụ Súng Tí Hon bậc 2, mở Loạt Pháo Oanh Tạc. Sau đó max Trụ Súng Tí Hon, max Dựng Tường Tâm Linh, max Loạt Pháo Oanh Tạc, cuối cùng max Trụ Y Tế.\nHết ô thì bán theo thứ tự: Enchanter's Emblem, Healbane.\nKhông nên mua: món súng (Swift Striker, Bullet Lifesteal, Quicksilver Reload), vì sát thương đến từ trụ, tường và pháo. Đồ súng để cho lối Súng. Món hồi máu (Healing Booster), vì Trụ Y Tế ở lối này chỉ là phần phụ và lên bậc sau cùng.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Mystic Expansion phù phép vào Trụ Súng Tí Hon. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3970837787
+     ],
+     "imbue": {
+      "754480263": 0
+     },
+     "items": [
+      3776945997,
+      3074274290,
+      968099481,
+      754480263,
+      3970837787
+     ],
+     "itemNotes": {
+      "754480263": "Gắn vào Trụ Súng Tí Hon: tầm thêm 20%, trụ đứng chỗ an toàn mà vẫn bắn tới địch. Sau nâng lên Greater Expansion.",
+      "968099481": "Sức mạnh phép rẻ đầu trận cho trụ và tường. Sau nâng lên Improved Spirit.",
+      "3074274290": "Nâng từ Sprint Boots: mỗi lần hạ gục hay hỗ trợ là thêm tốc chạy, tầm chiêu và linh hồn. Trụ bắn trúng nhiều đứa nên McGinnis dễ có hỗ trợ.",
+      "3776945997": "Trụ Súng Tí Hon có thêm một lượt, lúc nào cũng sẵn trụ để đặt khi trao đổi. Sau nâng lên Rapid Recharge.",
+      "3970837787": "Đứng sau trụ nên giữ máu cao dễ, có kháng phép, sức mạnh phép và giảm hồi chiêu gần như miễn phí. Bán khi hết ô."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Rapid Recharge cho nhiều trụ hơn. Compress Cooldown gắn vào Dựng Tường Tâm Linh. Duration Extender gắn vào Trụ Súng Tí Hon. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2603935618
+     ],
+     "imbue": {
+      "380806748": 2,
+      "2951612397": 0
+     },
+     "items": [
+      7409189,
+      1102081447,
+      2081037738,
+      2603935618,
+      380806748,
+      787198704,
+      2951612397,
+      3261353684,
+      1644605047
+     ],
+     "itemNotes": {
+      "7409189": "Thêm phép cho trụ, tường và pháo, nền cho Boundless Spirit.",
+      "380806748": "Gắn vào Dựng Tường Tâm Linh: tường hồi nhanh hơn 18%, có tường cho cả lúc mở giao tranh lẫn lúc rút. Sau nâng lên Superior Cooldown.",
+      "787198704": "Nhiều trụ hơn và hồi nhanh hơn, mua sớm để giành Rift.",
+      "1102081447": "Sát thương phép (trụ, tường, pháo) làm địch chậm lại và lướt ngắn hơn.",
+      "1644605047": "Nâng từ Grit: bị choáng, trói hay câm lặng là có ngay lá chắn 325. McGinnis chậm, hay bị nhảy vào nên cần. Sau nâng lên Indomitable.",
+      "2081037738": "Đạn trụ là phép nên kháng phép địch luôn bị trừ, đồng đội ăn theo.",
+      "2603935618": "Trụ, ult và tường đều cắt hồi máu liên tục, gặp tướng hút máu thì mua sớm. Bán khi hết ô.",
+      "2951612397": "Gắn vào Trụ Súng Tí Hon: trụ đứng lâu thêm 22%, gối được nhiều trụ cùng lúc. Sau nâng lên Superior Duration.",
+      "3261353684": "Nhiều trụ, nhiều tường, nhiều Trụ Y Tế hơn, hợp đánh boss hoặc thủ nhà."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1193964439,
+      3005970438,
+      2717651715,
+      2519598785,
+      343572757,
+      951866250,
+      493591231,
+      915014646
+     ],
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương phép là địch nổ, cháy và bị giảm hồi máu.",
+      "493591231": "Nâng từ Mystic Slow: Loạt Pháo Oanh Tạc trúng đứa nào thì 3 giây sau đứa đó bị choáng và ăn thêm 150 sát thương phép.",
+      "915014646": "Giảm hồi chiêu bản lớn. Món bậc 4 cuối cùng cho trận dài.",
+      "951866250": "Nâng từ Reactive Barrier: lần bị khống chế kế tiếp tự giải, kèm lá chắn và giảm 20% hồi chiêu. Địch nhảy vào khống chế bạn thì vẫn kịp dựng tường chặn lại.",
+      "1193964439": "Tường dài hơn, hồi máu rộng hơn, ult phủ rộng hơn, trụ bắn xa hơn.",
+      "2519598785": "Tăng mạnh sức mạnh phép: trụ súng và loạt pháo đau hơn hẳn.",
+      "2717651715": "Trụ, tường và mọi chiêu tồn tại lâu hơn.",
+      "3005970438": "Nâng từ Mystic Vulnerability: đánh phép càng lâu, địch càng ăn thêm sát thương phép. Món chính của lối trụ phép."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-23T12:14:20.387516+00:00"
+  },
+  {
+   "id": "a7400833-7bcd-4068-8d85-0ecbecf06406",
+   "hero_id": 79,
+   "title": "Rem FULL AP",
+   "summary": "Rem dồn hết vào phép: Ném Gối là nguồn sát thương chính, ném liên tục từ xa, rồi Giờ Ngủ Trưa ru ngủ cả đám cho tỉnh dậy ăn đòn nặng. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Rem bản này không đi hồi máu mà làm người gây sát thương. Ném Gối ăn sức mạnh phép rất tốt, lại ném được từ xa. Trúng một cái là các chiêu khác hồi nhanh thêm 5 giây, nên cứ ném trúng đều là Giờ Ngủ Trưa quay lại sớm. Đồ dồn vào ba thứ: thêm lượt Ném Gối, thêm sức mạnh phép và giảm hồi chiêu.\n\nĐi lane: Extra Charge cho Ném Gối thêm một lượt. Extra Spirit lên Improved Spirit để gối đau hơn, Mystic Burst nổ thêm mỗi lần tụ xong. Mystic Expansion gắn vào Ném Gối cho dễ trúng. Trophy Collector để đi hỗ trợ các lane kiếm linh hồn và tầm chiêu. Enchanter's Emblem đỡ phép, còn nhiều máu thì chiêu mạnh và hồi nhanh hơn.\n\nGiữa trận: Rapid Recharge là món đáng chờ nhất: Ném Gối thêm lượt và các lượt ra nhanh hơn. Tankbuster nổ thêm theo máu hiện tại, Mystic Vulnerability bào kháng phép để gối sau đau hơn gối trước. Compress Cooldown gắn vào Giờ Ngủ Trưa, sau lên Superior Cooldown cho mọi chiêu. Greater Expansion và Superior Duration cho Giờ Ngủ Trưa quét rộng và ru ngủ lâu hơn.\n\nCuối trận: Echo Shard và Mystic Reverb đều gắn vào Ném Gối: một cái cho ném thêm loạt nữa, một cái cho gối nổ lan và làm chậm. Boundless Spirit đẩy sức mạnh phép lên cao. Escalating Exposure và Spirit Burn ăn theo việc trúng chiêu liên tục. Transcendent Cooldown cho cả đồ bấm quay lại nhanh, Cheat Death giữ mạng khi bị bắt lẻ.\n\nGiao tranh: Đứng sau ném gối vào cụm địch, đừng lao lên trước. Đi Ké lên đồng đội để được hồi máu và né lúc bị rượt. Khi Đi Ké đã max, xuống khỏi lưng bạn vẫn còn mạnh phép hơn trong 10 giây, ném gối ngay lúc đó. Địch dồn cụm thì mở Giờ Ngủ Trưa nhìn thẳng vào chúng. Đứa đang ngủ ăn đủ sát thương sẽ tỉnh sớm, nên chờ gối và đồng đội sẵn sàng rồi hãy đánh.\n\nNâng kỹ năng: mở Ném Gối và lên bậc 1, mở Đi Ké, mở Trợ Thủ Tí Hon và lên bậc 1, Ném Gối bậc 2, mở Giờ Ngủ Trưa. Sau đó Trợ Thủ Tí Hon bậc 2, max Ném Gối, max Giờ Ngủ Trưa, max Đi Ké, cuối cùng max Trợ Thủ Tí Hon.\nKhông nên mua: món hồi máu và che chắn cho đồng đội (Healing Booster, Healing Nova, Divine Barrier), vì bản này cần tiền cho sức mạnh phép, muốn hồi máu thì chơi build Rem hỗ trợ. Món súng (Opening Rounds, Headshot Booster), vì sát thương nằm ở Ném Gối chứ không ở súng.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "early",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải",
+     "sell": [],
+     "imbue": {
+      "754480263": 0
+     },
+     "items": [
+      3776945997,
+      968099481,
+      1998374645,
+      3074274290,
+      754480263,
+      7409189,
+      3970837787
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép cho Ném Gối và Giờ Ngủ Trưa. Sau nâng lên Boundless Spirit.",
+      "754480263": "Gắn vào Ném Gối: ném xa hơn và trúng rộng hơn 20%. Sau nâng lên Greater Expansion.",
+      "968099481": "Sức mạnh phép rẻ đầu trận, Ném Gối hưởng rất nhiều. Sau nâng lên Improved Spirit.",
+      "1998374645": "Chiêu gây trên 80 sát thương nổ thêm 40, có Extra Spirit là Ném Gối vượt ngưỡng này. Sau nâng lên Tankbuster.",
+      "3074274290": "Nâng từ Sprint Boots: mỗi lần hạ gục hay hỗ trợ là thêm tốc chạy, tầm kỹ năng và linh hồn, giữ cả khi chết. Rem hay đi ké đồng đội nên dễ có hỗ trợ.",
+      "3776945997": "Ném Gối thêm một lượt và mạnh phép hơn một chút. Sau nâng lên Rapid Recharge.",
+      "3970837787": "Kháng phép, còn trên 65% máu thì thêm sức mạnh phép và giảm hồi chiêu. Rem đứng sau ném gối nên dễ giữ máu cao."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Rapid Recharge là trục, cho Ném Gối dùng liên tục. Compress Cooldown gắn vào Giờ Ngủ Trưa.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3
+     },
+     "items": [
+      2081037738,
+      380806748,
+      787198704,
+      2121044373,
+      1193964439,
+      3261353684,
+      2717651715
+     ],
+     "itemNotes": {
+      "380806748": "Gắn vào Giờ Ngủ Trưa: giảm 18% hồi chiêu, cắt được nhiều vì chiêu cuối của Rem hồi rất lâu. Sau nâng lên Superior Cooldown.",
+      "787198704": "Nâng từ Extra Charge: thêm 2 lượt và lượt hồi nhanh hơn, Ném Gối ném cả loạt.",
+      "1193964439": "Nâng từ Mystic Expansion: mọi kỹ năng xa và rộng hơn 30%. Ném Gối dễ trúng, Giờ Ngủ Trưa phủ được nhiều đứa hơn.",
+      "2081037738": "Địch dính phép bị giảm 8% kháng phép trong 7 giây, gối sau đau hơn gối trước. Sau nâng lên Escalating Exposure.",
+      "2121044373": "Nâng từ Mystic Burst: chiêu gây trên 165 sát thương nổ thêm theo máu hiện tại, bỏ qua kháng phép. Ném Gối bậc 3 là kích được.",
+      "2717651715": "Nâng từ Duration Extender: kỹ năng và trang bị kéo dài hơn 28%, địch ngủ lâu hơn trong Giờ Ngủ Trưa.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi kỹ năng hồi nhanh hơn 20%. Sau nâng lên Transcendent Cooldown."
+     }
+    },
+    {
+     "h": 6,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải. Echo Shard và Mystic Reverb đều gắn vào Ném Gối.",
+     "sell": [],
+     "imbue": {
+      "630839635": 0,
+      "3577481646": 0
+     },
+     "items": [
+      630839635,
+      3577481646,
+      2519598785,
+      915014646,
+      343572757,
+      3361811174,
+      3005970438
+     ],
+     "itemNotes": {
+      "343572757": "Gây đủ 500 sát thương phép lên một đứa trong 5 giây là nó nổ, cháy và bị giảm hồi máu. Vài cái gối liền tay là đủ kích.",
+      "630839635": "Gắn vào Ném Gối: bấm để làm mới hồi chiêu, ném tiếp ngay khi vừa hết gối.",
+      "915014646": "Nâng từ Superior Cooldown: giảm 25% hồi chiêu cả kỹ năng lẫn trang bị, Echo Shard cũng quay lại nhanh.",
+      "2519598785": "Nâng từ Improved Spirit: tăng mạnh sức mạnh phép, gối và Giờ Ngủ Trưa đều đau hơn hẳn.",
+      "3005970438": "Nâng từ Mystic Vulnerability: mỗi lần gây sát thương phép là đứa đó ăn phép của bạn đau hơn, cộng dồn tới 12 lần.",
+      "3361811174": "Ăn đòn chết người thì bất tử vài giây thay vì gục. Đủ để Đi Ké lên đồng đội mà thoát.",
+      "3577481646": "Gắn vào Ném Gối: gối trúng thì nổ lan 50% sát thương ra địch xung quanh, làm chậm và hút máu cho bạn."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    2,
+    0,
+    3,
+    2,
+    0,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-16T17:46:28.55671+00:00",
+   "updated_at": "2026-12-23T12:14:20.387516+00:00"
+  }
+ ]
+}

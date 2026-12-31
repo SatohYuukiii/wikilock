@@ -1,0 +1,175 @@
+{
+ "taken_at": "2026-12-31T07:05:57.975Z",
+ "count": 1,
+ "builds": [
+  {
+   "id": "9deae996-83c9-4305-97b6-ce4907800db1",
+   "hero_id": 10,
+   "title": "★ Paradox Bắn Tỉa Tráo Đổi · Gun/AP",
+   "summary": "Paradox bắn tỉa: đứng xa bắn đau nhờ Sharpshooter, Súng Tỉa Động Năng ngưng đọng mục tiêu, Nghịch Lý Tráo Đổi lôi đứa đứng sau vào giữa đội mình. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Mọi thứ xoay quanh việc đứng xa. Súng Tỉa Động Năng gây sát thương phép nhưng tăng theo sát thương vũ khí, nên đồ súng làm đau cả đạn thường lẫn phát tỉa. Sharpshooter cộng nhiều sát thương khi đứng cách địch từ 15m. Phần phép (Tankbuster, Mystic Reverb, Echo Shard) để mỗi phát tỉa trúng là đáng tiền. Nghịch Lý Tráo Đổi đổi chỗ với đứa quan trọng nhất, ném nó vào giữa đồng đội bạn.\n\nĐi lane: Restorative Shot để trụ lane, nhớ bắn vào tướng. High-Velocity Rounds và Long Range ghép thành Sharpshooter, có món này là bắt đầu bắn đau. Battle Vest đỡ đạn và thêm sát thương lúc còn nhiều máu. Mystic Burst cho phát tỉa nổ thêm. Extra Health, Extra Stamina để khó chết, Slowing Hex giữ chân đứa định áp sát.\n\nGiữa trận: Fortitude cho máu dày, mà còn nhiều máu thì Hollow Point mới phát huy. Express Shot cho phát bắn kế tiếp thành hai phát liền. Tankbuster nổ thêm theo máu hiện tại. Compress Cooldown gắn vào Súng Tỉa Động Năng để tỉa thường xuyên hơn. Stamina Mastery để giữ khoảng cách, Superior Duration cho Tường Thời Gian đứng lâu.\n\nCuối trận: Echo Shard và Mystic Reverb đều gắn vào Súng Tỉa Động Năng: tỉa liền hai phát, phát nào cũng nổ lan, làm chậm và hút máu. Glass Cannon tăng rất nhiều sát thương vũ khí, phát tỉa cũng đau theo. Vortex Web gom cụm cho Lựu Đạn Xung. Escalating Exposure và Spirit Burn ăn theo phần phép. Superior Cooldown lên Transcendent Cooldown cho chiêu quay lại nhanh, Indomitable khi hay bị bắt.\n\nGiao tranh: Đứng xa bắn tỉa, dựng Tường Thời Gian chặn đạn địch và bắn xuyên qua tường cho đạn đau hơn. Muốn bắt người thì ném Lựu Đạn Xung ngay chỗ mình đứng, rồi Nghịch Lý Tráo Đổi với đứa đứng sau: nó rơi đúng vào vùng lựu đạn. Tụ Súng Tỉa Động Năng kết liễu. Tráo xong bạn đứng ở phía địch, nên tính đường ra trước.\n\nNâng kỹ năng: mở Lựu Đạn Xung và lên bậc 1, mở Súng Tỉa Động Năng và lên bậc 1, mở Tường Thời Gian, Súng Tỉa Động Năng bậc 2, mở Nghịch Lý Tráo Đổi. Sau đó Tường Thời Gian bậc 2, Nghịch Lý Tráo Đổi bậc 2, max Súng Tỉa Động Năng, max Nghịch Lý Tráo Đổi, max Tường Thời Gian, cuối cùng max Lựu Đạn Xung.\nHết ô thì bán theo thứ tự: Restorative Shot.\nKhông nên mua: món súng tầm gần (Close Quarters, Point Blank), vì sát thương của lối này nằm ở khoảng cách từ 15m trở lên. Healbane, vì bạn gây sát thương chủ yếu bằng đạn, cần giảm hồi máu thì có món bắn đầu ở khung Chống hồi máu. Cursed Relic, vì phải lại gần địch và còn làm giảm sát thương của chính bạn.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3862866912
+     ],
+     "imbue": {},
+     "items": [
+      3862866912,
+      3077079169,
+      3331811235,
+      1235347618,
+      1998374645,
+      2152872419,
+      4139877411
+     ],
+     "itemNotes": {
+      "1235347618": "Kháng đạn sớm, còn nhiều máu thì bắn đau và nhanh hơn.",
+      "1998374645": "Chiêu gây sát thương lớn thì đau thêm. Sau nâng lên Tankbuster.",
+      "2152872419": "Nâng từ Long Range và High-Velocity Rounds: đứng cách địch từ 15m là thêm 60% sát thương vũ khí, kèm phóng to khi ngắm. Trục của lối bắn tỉa.",
+      "3077079169": "Đạn bay nhanh, dễ trúng từ xa. Ghép với Long Range thành Sharpshooter.",
+      "3331811235": "Đứng xa mục tiêu là bắn đau hơn. Sau nâng lên Sharpshooter.",
+      "3862866912": "Viên đạn kế tiếp hồi máu cho bạn. Bắn trúng tướng hồi 50, trúng lính chỉ 20, nên để dành cho tướng. Bán khi hết ô.",
+      "4139877411": "Thêm một thể lực để giữ khoảng cách. Sau nâng lên Stamina Mastery."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Hollow Point và Express Shot là trục phần súng. Compress Cooldown gắn vào Súng Tỉa Động Năng.",
+     "sell": [],
+     "imbue": {
+      "380806748": 2
+     },
+     "items": [
+      2121044373,
+      690458959,
+      380806748,
+      2717651715,
+      2678489038,
+      334300056,
+      3261353684
+     ],
+     "itemNotes": {
+      "334300056": "Nâng từ Extra Stamina: thêm 2 thể lực, lướt trên không xa hơn và được thêm một lần. Vừa bay vừa tụ Súng Tỉa Động Năng, ai lao vào cũng khó bám.",
+      "380806748": "Súng Tỉa Động Năng hồi nhanh hơn, bắn ngưng đọng nhiều lần hơn.",
+      "690458959": "Phát bắn kế tiếp bắn hai lần liên tiếp với sát thương tăng mạnh. Mở đòn hoặc kết liễu.",
+      "2121044373": "Nâng từ Mystic Burst: chiêu gây trên 165 sát thương nổ thêm theo máu hiện tại, bỏ qua kháng phép. Hợp với Súng Tỉa Động Năng tụ đầy và Nghịch Lý Tráo Đổi.",
+      "2678489038": "Còn nhiều máu thì bắn đau hơn và giảm kháng đạn của địch.",
+      "2717651715": "Nâng từ Duration Extender: mọi chiêu và trang bị kéo dài hơn 28%. Tường Thời Gian đứng lâu hơn, Lựu Đạn Xung phát xung lâu hơn.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi chiêu hồi nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải. Echo Shard và Mystic Reverb gắn vào Súng Tỉa Động Năng.",
+     "sell": [],
+     "imbue": {
+      "630839635": 2,
+      "3577481646": 2
+     },
+     "items": [
+      630839635,
+      3577481646,
+      343572757,
+      915014646,
+      3005970438,
+      2820116164
+     ],
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương phép là địch nổ, cháy và bị giảm hồi máu.",
+      "630839635": "Gắn vào Súng Tỉa Động Năng: bấm để làm mới hồi chiêu, tỉa liền phát thứ hai vào đứa vừa bị ngưng đọng.",
+      "915014646": "Nâng từ Superior Cooldown: chiêu và món đều hồi nhanh hơn nữa.",
+      "3005970438": "Nâng từ Mystic Vulnerability: mỗi lần gây sát thương phép là đứa đó ăn phép sau đau hơn. Lựu Đạn Xung trúng vài xung rồi mới tỉa là đẹp nhất.",
+      "3577481646": "Gắn vào Súng Tỉa Động Năng: phát tỉa làm chậm, hút máu và nổ lan 50% sát thương lên địch xung quanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1282141666,
+      3361811174
+     ],
+     "itemNotes": {}
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      951866250
+     ],
+     "itemNotes": {
+      "951866250": "Nâng từ Reactive Barrier: lần tới bị choáng, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu. Cứu bạn khi tráo xong bị cả đám bắt."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 21,
+     "id": "antiheal",
+     "name": "Chống phép",
+     "note": "Địch hồi máu nhiều.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1955841979
+     ],
+     "itemNotes": {}
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    2,
+    2,
+    1,
+    2,
+    3,
+    1,
+    1,
+    3,
+    3,
+    2,
+    3,
+    1,
+    0,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-24T06:34:24.846089+00:00"
+  }
+ ]
+}

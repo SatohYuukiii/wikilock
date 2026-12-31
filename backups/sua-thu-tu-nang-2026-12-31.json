@@ -1,0 +1,1028 @@
+{
+ "taken_at": "2026-12-31T06:26:54.980Z",
+ "count": 6,
+ "builds": [
+  {
+   "id": "770d4b5f-429a-4dea-bcd8-801eda49ec94",
+   "hero_id": 15,
+   "title": "★ Bebop Bom Phép · AP Burst",
+   "summary": "Bebop bom: móc địch về, dán Bom Dính rồi đấm hất lên cho bom nổ. Bom trúng tướng càng nhiều thì càng đau vĩnh viễn. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Bebop bom lấy Bom Dính làm nguồn sát thương chính. Móc Câu Gắp Địch kéo một đứa về, dán Bom Dính, Cú Đấm Bộc Phá hất nó lên rồi bom nổ. Mỗi lần bom trúng hoặc hạ gục tướng, Bom Dính được cộng sát thương vĩnh viễn, nên càng dán trúng nhiều càng mạnh. Ba món phù phép đều gắn vào Bom Dính để dán liên tục và nổ lan.\n\nĐi lane: Mystic Burst để mỗi trái bom nổ thêm. Spirit Strike cho cú đấm thường sau khi móc về. Sprint Boots lên Trophy Collector: hạ gục và hỗ trợ cho thêm tốc chạy, tầm chiêu (Móc Câu xa hơn) và linh hồn. Extra Spirit lên Improved Spirit. Enchanter's Emblem lúc còn nhiều máu.\n\nGiữa trận: Compress Cooldown gắn vào Bom Dính, sau nâng lên Superior Cooldown. Echo Shard cũng gắn vào Bom Dính: bấm là làm mới hồi chiêu bom, dán liền hai trái. Tankbuster nổ thêm theo máu hiện tại. Spirit Snatch cướp phép bằng cú đấm. Enduring Speed để vào tầm Móc Câu.\n\nCuối trận: Mystic Reverb gắn vào Bom Dính cho bom nổ lan, làm chậm và hút máu. Boundless Spirit, Spirit Burn và Escalating Exposure dồn sát thương. Transcendent Cooldown cho cả Echo Shard quay lại nhanh.\n\nGiao tranh: đứng sau tường chờ Móc Câu. Móc trúng đứa đứng lẻ hoặc carry thì dán Bom Dính, bấm Echo Shard dán thêm trái nữa, Cú Đấm Bộc Phá hất lên. Địch dồn cụm và bị làm chậm thì Tia Năng Lượng Tối Thượng quét cả đám.\n\nNâng kỹ năng: mở Bom Dính và lên bậc 1, mở Móc Câu Gắp Địch, mở Cú Đấm Bộc Phá, Bom Dính bậc 2, Cú Đấm Bộc Phá bậc 1, mở Tia Năng Lượng Tối Thượng. Sau đó Móc Câu Gắp Địch bậc 2, max Cú Đấm Bộc Phá, max Móc Câu Gắp Địch, max Bom Dính, cuối cùng max Tia Năng Lượng Tối Thượng.\nHết ô thì bán theo thứ tự: Enchanter's Emblem.\nKhông nên mua: món súng (Headshot Booster, Headhunter), vì lối bom gây sát thương bằng chiêu. Đồ súng để cho lối Súng Móc.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3970837787
+     ],
+     "imbue": {},
+     "items": [
+      1998374645,
+      465043967,
+      3399065363,
+      3074274290,
+      968099481,
+      7409189,
+      3970837787
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép cho Bom Dính và Tia Năng Lượng Tối Thượng. Sau nâng lên Boundless Spirit.",
+      "465043967": "Móc về xong đấm thường: thêm sát thương phép và giảm kháng phép cho bom nổ đau hơn. Sau nâng lên Spirit Snatch.",
+      "968099481": "Sức mạnh phép rẻ đầu trận. Sau nâng lên Improved Spirit.",
+      "1998374645": "Chiêu gây trên 80 sát thương nổ thêm 40 sát thương, trái Bom Dính nào cũng kích. Sau nâng lên Tankbuster.",
+      "3074274290": "Nâng từ Sprint Boots: mỗi lần hạ gục hay hỗ trợ là thêm tốc chạy, tầm kỹ năng và linh hồn, giữ cả khi chết. Móc Câu cũng xa thêm.",
+      "3399065363": "Chạy nước rút nhanh hơn để đi gank sớm. Sau nâng lên Trophy Collector.",
+      "3970837787": "Còn trên 65% máu thì thêm sức mạnh phép và giảm hồi chiêu. Bebop bom đứng sau ném bom nên dễ giữ máu cao. Bán khi hết ô."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Compress Cooldown và Echo Shard gắn vào Bom Dính.",
+     "sell": [],
+     "imbue": {
+      "380806748": 1,
+      "630839635": 1
+     },
+     "items": [
+      2447176615,
+      380806748,
+      3190916303,
+      2121044373,
+      630839635,
+      3261353684
+     ],
+     "itemNotes": {
+      "380806748": "Gắn vào Bom Dính: giảm 18% hồi chiêu, dán bom thường xuyên hơn để cộng sát thương vĩnh viễn. Sau nâng lên Superior Cooldown.",
+      "630839635": "Gắn vào Bom Dính: bấm để làm mới hồi chiêu bom, dán liền hai trái lên cùng một đứa.",
+      "2121044373": "Nâng từ Mystic Burst: bom gây trên 165 sát thương nổ thêm sát thương theo máu hiện tại, bỏ qua kháng phép.",
+      "2447176615": "Chạy nhanh hơn và bớt bị làm chậm, dễ áp vào tầm Móc Câu. Sau nâng lên Juggernaut.",
+      "3190916303": "Nâng từ Spirit Strike: cú đấm sau khi móc về cướp kháng phép và sức mạnh phép.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi kỹ năng hồi nhanh hơn 20%, Móc Câu và Cú Đấm cũng quay lại sớm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải. Mystic Reverb gắn vào Bom Dính.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 1
+     },
+     "items": [
+      2519598785,
+      3577481646,
+      915014646,
+      343572757,
+      3005970438
+     ],
+     "itemNotes": {
+      "343572757": "Bom cộng Tia Năng Lượng dư sức kích: nổ thêm và thiêu đốt, kèm giảm hồi máu.",
+      "915014646": "Nâng từ Superior Cooldown: giảm hồi chiêu cả kỹ năng lẫn trang bị, Echo Shard cũng quay lại nhanh.",
+      "2519598785": "Nâng từ Improved Spirit: thêm 15% sức mạnh phép, bom và Tia Năng Lượng đều to ra.",
+      "3005970438": "Mỗi lần gây sát thương phép là đứa đó ăn chiêu sau đau hơn: bom, cú nổ lan và tia quét cộng dồn rất nhanh.",
+      "3577481646": "Gắn vào Bom Dính: bom nổ lan 50% sát thương lên địch xung quanh, làm chậm và hút máu."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1250307611,
+      3491236900
+     ],
+     "itemNotes": {
+      "1250307611": "Nâng từ Enduring Speed: đứa nào bắn bạn cũng bị giảm 40% tốc độ bắn, kèm chống làm chậm.",
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng của đạn. Đội địch toàn súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      1955841979
+     ],
+     "itemNotes": {
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu.",
+      "2163598980": "Kháng phép, xuống dưới nửa máu thì thêm. Đỡ khi bị dồn chiêu lúc vừa móc người về.",
+      "3028234315": "Bị chiêu nặng trúng là một kỹ năng ngẫu nhiên của bạn hồi nhanh thêm 4 giây."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3731635960
+     ],
+     "itemNotes": {
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua sớm khi bị khống chế nhiều, sau nâng lên Unstoppable hoặc Spellbreaker.",
+      "3731635960": "Bấm để xoá mọi hiệu ứng xấu trừ chiêu cuối, kèm hồi máu và tăng tốc chạy. Không bấm được khi đang bị choáng."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    2,
+    0,
+    1,
+    0,
+    3,
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-23T14:27:58.417874+00:00"
+  },
+  {
+   "id": "21a5a0e6-9ff3-4bfe-9929-f0ed511978ef",
+   "hero_id": 35,
+   "title": "★ Viscous Phép Nhớt · AP",
+   "summary": "Viscous phép: đứng xa ném Bắn Tóe Chất Nhầy và gọi Thủy Thạch Thần Chưởng, dồn đồ cho chiêu hồi nhanh, tầm rộng và kéo dài. Khối Lập Phương Hộ Vệ để cứu mình hoặc cứu đồng đội. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Viscous phép gây sát thương từ xa, không cần lao vào đấm. Bắn Tóe Chất Nhầy là chiêu chính: nảy nhiều lần, để lại vũng nhớt làm chậm địch và giúp đội mình trượt nhanh hơn. Thủy Thạch Thần Chưởng hất tung cả cụm từ khoảng cách an toàn. Đồ chia ba phần: sức mạnh phép, hồi chiêu, và tầm với thời gian chiêu. Khối Lập Phương Hộ Vệ cũng được đầu tư đồ để giữ người sống.\n\nĐi lane: Mystic Burst trước cho Bắn Tóe Chất Nhầy đau hơn. High-Velocity Rounds rồi Opening Rounds để bắn rỉa lúc chờ hồi chiêu. Arcane Surge: lướt nhảy xong thì ném chiêu, chiêu đó xa hơn và mạnh hơn. Extra Charge cho Thủy Thạch Thần Chưởng thêm lượt. Mystic Expansion gắn vào Bắn Tóe Chất Nhầy cho vùng nổ rộng hơn. Enchanter's Emblem và Extra Spirit thêm sức mạnh phép.\n\nGiữa trận: Improved Spirit trước để chiêu có lực, rồi Tankbuster cho những chiêu gây trên 165 sát thương. Compress Cooldown gắn vào Linh Thạch Ma Cầu, Duration Extender gắn vào Khối Lập Phương Hộ Vệ. Rapid Recharge cho Thủy Thạch Thần Chưởng thêm lượt nữa. Sau đó nâng lên bộ ba Superior Cooldown, Greater Expansion và Superior Duration: chiêu nào cũng hồi nhanh, rộng và lâu hơn.\n\nCuối trận: Boundless Spirit thêm một cục sức mạnh phép. Echo Shard gắn vào Khối Lập Phương Hộ Vệ, cứu được hai lần liền. Mystic Reverb gắn vào Bắn Tóe Chất Nhầy để hút máu và dội sát thương ra cả cụm. Diviner's Kevlar cho lá chắn lớn khi lăn Linh Thạch Ma Cầu. Spirit Burn thiêu đốt đứa ăn nhiều chiêu, Transcendent Cooldown cho cả chiêu lẫn Echo Shard hồi nhanh.\n\nGiao tranh: Đứng sau tuyến đầu, rải Bắn Tóe Chất Nhầy xuống chân địch để làm chậm. Đứa nào chậm lại thì gọi Thủy Thạch Thần Chưởng hất lên, nhớ là địch gạt đòn được cú này. Địch dồn cụm thì lăn Linh Thạch Ma Cầu vào để làm choáng. Đồng đội bị dồn thì nhốt họ vào Khối Lập Phương Hộ Vệ, còn bạn bị bắt thì tự nhốt mình.\n\nNâng kỹ năng: mở Bắn Tóe Chất Nhầy và lên bậc 1, mở Khối Lập Phương Hộ Vệ, mở Thủy Thạch Thần Chưởng, Bắn Tóe Chất Nhầy bậc 2, mở Linh Thạch Ma Cầu. Sau đó max Bắn Tóe Chất Nhầy, Thủy Thạch Thần Chưởng bậc 1, max Linh Thạch Ma Cầu, max Khối Lập Phương Hộ Vệ, cuối cùng max Thủy Thạch Thần Chưởng.\nKhông nên mua: món cận chiến (Spirit Snatch, Melee Charge), vì lối này đứng xa ném chiêu, không áp sát để đấm. Món súng đắt tiền (Burst Fire, Lucky Shot), vì súng chỉ để rỉa lúc chờ hồi chiêu.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {
+      "754480263": 0
+     },
+     "items": [
+      1998374645,
+      3077079169,
+      2064029594,
+      1150006784,
+      3776945997,
+      3970837787,
+      754480263,
+      968099481
+     ],
+     "itemNotes": {
+      "754480263": "Phù phép vào Bắn Tóe Chất Nhầy: ném xa hơn, vũng nhớt rộng hơn.",
+      "968099481": "Sức mạnh phép rẻ cho Bắn Tóe Chất Nhầy. Sau nâng lên Improved Spirit.",
+      "1150006784": "Nâng từ Extra Stamina: lướt nhảy xong thì chiêu kế tiếp được thêm tầm, thời gian và sức mạnh phép.",
+      "1998374645": "Chiêu gây nhiều sát thương được cộng thêm sát thương, Bắn Tóe Chất Nhầy đau hơn. Sau nâng lên Tankbuster.",
+      "2064029594": "Nâng từ High-Velocity Rounds: bắn đau hơn vào địch còn trên nửa máu, hợp để rỉa máu.",
+      "3077079169": "Đạn bay nhanh hơn, dễ trúng. Sau nâng lên Opening Rounds.",
+      "3776945997": "Thủy Thạch Thần Chưởng thêm 1 lượt, hất địch được nhiều lần hơn trong một pha. Sau nâng lên Rapid Recharge.",
+      "3970837787": "Kháng phép, còn trên 65% máu thì thêm sức mạnh phép và giảm hồi chiêu. Bạn đứng xa ném chiêu nên dễ giữ máu cao."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Compress Cooldown gắn vào Linh Thạch Ma Cầu. Duration Extender gắn vào Khối Lập Phương Hộ Vệ. Superior Cooldown và Greater Expansion là trục, chiêu hồi nhanh và rộng hơn hẳn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3,
+      "2951612397": 1
+     },
+     "items": [
+      7409189,
+      380806748,
+      2951612397,
+      2121044373,
+      787198704,
+      3261353684,
+      1193964439,
+      2717651715
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép. Sau nâng lên Boundless Spirit.",
+      "380806748": "Phù phép vào Linh Thạch Ma Cầu: chiêu cuối hồi nhanh hơn. Sau nâng lên Superior Cooldown.",
+      "787198704": "Nâng từ Extra Charge: Thủy Thạch Thần Chưởng thêm 2 lượt, hồi nhanh hơn và bớt phải chờ giữa hai cú đấm.",
+      "1193964439": "Nâng từ Mystic Expansion: mọi chiêu và trang bị có tầm và vùng rộng hơn.",
+      "2121044373": "Nâng từ Mystic Burst: chiêu lớn gây thêm sát thương theo máu hiện tại, bỏ qua kháng phép.",
+      "2717651715": "Nâng từ Duration Extender: mọi chiêu và trang bị kéo dài hơn, vũng nhớt nằm lâu hơn.",
+      "2951612397": "Phù phép vào Khối Lập Phương Hộ Vệ: nhốt lâu hơn, hồi máu được lâu hơn. Sau nâng lên Superior Duration.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi chiêu hồi nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {
+      "630839635": 1,
+      "3577481646": 0
+     },
+     "items": [
+      2519598785,
+      630839635,
+      3577481646,
+      2820116164,
+      343572757,
+      915014646
+     ],
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương phép lên một đứa là nổ và thiêu đốt nó, kèm giảm hồi máu.",
+      "630839635": "Gắn vào Khối Lập Phương Hộ Vệ: bấm là làm mới hồi chiêu, nhốt cứu được hai lần liền, ví dụ một cho đồng đội, một cho mình.",
+      "915014646": "Nâng từ Superior Cooldown: chiêu và trang bị hồi nhanh hơn nữa.",
+      "2519598785": "Nâng từ Improved Spirit: thêm nhiều sức mạnh phép.",
+      "2820116164": "Bật Linh Thạch Ma Cầu là nhận lá chắn lớn và thêm sức mạnh phép tạm thời.",
+      "3577481646": "Phù phép vào Bắn Tóe Chất Nhầy: hút máu, làm chậm và dội thêm sát thương lên địch đứng quanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3491236900
+     ],
+     "itemNotes": {
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng của đạn. Đội địch toàn súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3028234315,
+      1955841979
+     ],
+     "itemNotes": {
+      "1955841979": "Nâng từ Debuff Reducer: lần ăn sát thương phép lớn kế tiếp giảm 65%, đỡ được một cú dồn chiêu.",
+      "3028234315": "Kháng phép và thêm sức mạnh phép. Bị chiêu nặng trúng là một kỹ năng ngẫu nhiên của bạn hồi nhanh thêm 4 giây."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 6,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1662311306,
+      951866250
+     ],
+     "itemNotes": {
+      "951866250": "Nâng từ Reactive Barrier: lần tới bị choáng, xích, trói hay câm lặng thì tự giải, kèm lá chắn và giảm 20% hồi chiêu. Giải xong là kịp tự nhốt vào Khối Lập Phương Hộ Vệ.",
+      "1662311306": "Bấm để xoá hiệu ứng xấu (trừ choáng), kèm lá chắn và chạy nhanh. Dùng được cho đồng đội."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    2,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-31T04:29:38.426885+00:00"
+  },
+  {
+   "id": "077123dd-b548-4f22-b155-ae216abeec03",
+   "hero_id": 35,
+   "title": "Viscous Đấm Phép · Melee/AP",
+   "summary": "Viscous đấm phép: làm chậm bằng Bắn Tóe Chất Nhầy, hất tung bằng Thủy Thạch Thần Chưởng, rồi áp sát đấm để Spirit Snatch cướp phép. Khối Lập Phương Hộ Vệ cứu mình hoặc đồng đội. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Viscous đấm phép ném chiêu trước rồi lao vào đấm. Bắn Tóe Chất Nhầy làm chậm, Thủy Thạch Thần Chưởng hất địch lên, bạn áp sát và đấm. Mỗi cú đấm với Spirit Snatch cướp kháng phép và sức mạnh phép, nên chiêu ném sau đó đau hơn. Khối Lập Phương Hộ Vệ là đường lui khi lao vào quá sâu, hoặc để cứu đồng đội đang bị dồn.\n\nĐi lane: Close Quarters cho súng đau hơn ở tầm gần và bớt đau khi bị đấm. Mystic Burst cho Bắn Tóe Chất Nhầy. Melee Lifesteal giữ máu, Spirit Strike và Melee Charge cho cú đấm. Extra Charge cho Thủy Thạch Thần Chưởng thêm lượt. Mystic Expansion cũng gắn vào Thủy Thạch Thần Chưởng, hất trúng nhiều đứa hơn.\n\nGiữa trận: Warp Stone để lao vào hoặc thoát ra. Lifestrike và Spirit Snatch là trục: một món hồi máu và làm chậm, một món cướp phép, đều kích bằng cú đấm. Point Blank để bắn xen giữa các cú đấm. Compress Cooldown gắn vào Linh Thạch Ma Cầu, Rapid Recharge cho Thủy Thạch Thần Chưởng thêm lượt. Tankbuster cho chiêu lớn, rồi lên Superior Cooldown, Greater Expansion và Superior Duration cho cả bộ kỹ năng.\n\nCuối trận: Crushing Fists trước: cú đấm mạnh đau hơn, đấm đủ cộng dồn là địch choáng. Phantom Strike bắt đứa đứng sau và tước vũ khí của nó. Mystic Reverb gắn vào Bắn Tóe Chất Nhầy để hút máu và làm chậm cả cụm. Boundless Spirit thêm sức mạnh phép, Transcendent Cooldown cho chiêu, Warp Stone và Phantom Strike hồi nhanh.\n\nGiao tranh: Rải Bắn Tóe Chất Nhầy dưới chân địch, Thủy Thạch Thần Chưởng hất cả cụm, rồi bấm Warp Stone lao vào đấm. Địch dồn cụm thì lăn Linh Thạch Ma Cầu vào giữa để làm choáng nhiều đứa. Yếu máu thì tự nhốt mình vào Khối Lập Phương Hộ Vệ, hồi máu xong được tăng tốc để đánh tiếp hoặc rút. Đồng đội bị dồn thì nhốt họ.\n\nNâng kỹ năng: mở Bắn Tóe Chất Nhầy và lên bậc 1, mở Khối Lập Phương Hộ Vệ, mở Thủy Thạch Thần Chưởng, Bắn Tóe Chất Nhầy bậc 2, Thủy Thạch Thần Chưởng bậc 1, mở Linh Thạch Ma Cầu. Sau đó max Bắn Tóe Chất Nhầy, max Linh Thạch Ma Cầu, max Thủy Thạch Thần Chưởng, cuối cùng max Khối Lập Phương Hộ Vệ.\nKhông nên mua: món súng tầm xa (Long Range, Sharpshooter), vì lối này luôn áp sát để đấm. Món chỉ thêm đạn (Extended Magazine, Titanic Magazine), vì bạn đấm và ném chiêu là chính, bắn chỉ xen vào giữa.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải.",
+     "sell": [],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      1342610602,
+      1998374645,
+      1437614329,
+      3776945997,
+      465043967,
+      754480263,
+      26002154
+     ],
+     "itemNotes": {
+      "26002154": "Cú đấm mạnh kế tiếp xa hơn 50% và đau hơn, dễ với tới đứa vừa bị hất. Sau nâng lên Crushing Fists.",
+      "465043967": "Đấm trúng tướng là gây thêm sát thương phép và giảm kháng phép. Sau nâng lên Spirit Snatch.",
+      "754480263": "Phù phép vào Thủy Thạch Thần Chưởng: nắm đấm đánh xa hơn, vùng hất rộng hơn.",
+      "1342610602": "Thêm 20% sát thương vũ khí ở tầm gần, kèm kháng cận chiến. Hợp vì bạn hay áp sát để đấm. Sau nâng lên Point Blank.",
+      "1437614329": "Cú cận chiến kế tiếp hồi máu, đổi máu ở lane có lời.",
+      "1998374645": "Chiêu gây nhiều sát thương được cộng thêm sát thương, Bắn Tóe Chất Nhầy đau hơn. Sau nâng lên Tankbuster.",
+      "3776945997": "Thủy Thạch Thần Chưởng thêm 1 lượt, hất địch được nhiều lần hơn. Sau nâng lên Rapid Recharge."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Spirit Snatch và Lifestrike là trục của lối đấm. Compress Cooldown gắn vào Linh Thạch Ma Cầu.",
+     "sell": [],
+     "imbue": {
+      "380806748": 3
+     },
+     "items": [
+      3270001687,
+      1252627263,
+      380806748,
+      2095565695,
+      3190916303,
+      2121044373,
+      787198704,
+      3261353684,
+      1193964439,
+      2717651715
+     ],
+     "itemNotes": {
+      "380806748": "Phù phép vào Linh Thạch Ma Cầu: chiêu cuối hồi nhanh hơn. Sau nâng lên Superior Cooldown.",
+      "787198704": "Nâng từ Extra Charge: Thủy Thạch Thần Chưởng thêm 2 lượt, hồi nhanh hơn và bớt phải chờ giữa hai lần dùng.",
+      "1193964439": "Nâng từ Mystic Expansion: mọi chiêu và trang bị có tầm và vùng rộng hơn.",
+      "1252627263": "Nâng từ Melee Lifesteal: cú đấm hồi máu theo sát thương gây ra và làm chậm mạnh, địch khó chạy khỏi cú đấm sau.",
+      "2095565695": "Nâng từ Close Quarters: thêm 50% sát thương vũ khí ở tầm gần và đạn làm chậm. Bắn xen giữa các cú đấm.",
+      "2121044373": "Nâng từ Mystic Burst: chiêu lớn gây thêm sát thương theo máu hiện tại, bỏ qua kháng phép.",
+      "2717651715": "Nâng từ Duration Extender: chiêu kéo dài hơn 28%. Linh Thạch Ma Cầu lăn lâu hơn, vũng nhớt nằm lâu hơn.",
+      "3190916303": "Nâng từ Spirit Strike: mỗi cú đấm cướp kháng phép và sức mạnh phép của địch.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi chiêu hồi nhanh hơn.",
+      "3270001687": "Bấm để dịch chuyển thẳng tới trước kèm kháng đạn, lao vào đấm hoặc thoát."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 0
+     },
+     "items": [
+      800008313,
+      1371725689,
+      3577481646,
+      2519598785,
+      915014646
+     ],
+     "itemNotes": {
+      "800008313": "Nâng từ Melee Charge: cú đấm mạnh xa và đau hơn, cận chiến cộng dồn giảm kháng đạn, đủ cộng dồn thì làm choáng.",
+      "915014646": "Nâng từ Superior Cooldown: chiêu và trang bị hồi nhanh hơn nữa.",
+      "1371725689": "Bấm để dịch chuyển tới một đứa, kéo nó xuống, làm chậm và tước vũ khí.",
+      "2519598785": "Nâng từ Improved Spirit: thêm nhiều sức mạnh phép.",
+      "3577481646": "Phù phép vào Bắn Tóe Chất Nhầy: hút máu, làm chậm và dội thêm sát thương lên địch đứng quanh."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "color": "orange",
+     "imbue": {},
+     "items": [
+      1235347618,
+      805079544
+     ],
+     "itemNotes": {
+      "805079544": "Nâng từ Grit: kháng đạn, ăn nhiều đạn trong chốc lát là có lá chắn.",
+      "1235347618": "Kháng đạn, còn nhiều máu thì súng đau và bắn nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 3,
+     "x": 3,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3970837787,
+      2163598980
+     ],
+     "itemNotes": {
+      "2163598980": "Kháng phép dày, dưới nửa máu thì thêm kháng phép.",
+      "3970837787": "Kháng phép, còn nhiều máu thì thêm sức mạnh phép và giảm hồi chiêu."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    0,
+    1,
+    2,
+    0,
+    2,
+    3,
+    0,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-31T04:29:11.509412+00:00"
+  },
+  {
+   "id": "47e0d7ad-6509-4dc6-9098-5664927e1de4",
+   "hero_id": 50,
+   "title": "★ Pocket Phép Bùng Nổ · AP",
+   "summary": "Pocket phép: Áo Choàng Bay vào giữa cụm địch, Đọa Đày rồi Mưa Đạn lên cả đám, nguy thì trốn vào Va Li Phù Thủy. Gần như không cần súng. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Pocket phép bỏ đồ súng, dồn hết vào sức mạnh phép, hồi chiêu và tầm chiêu. Mỗi quả Mưa Đạn trúng tướng là sát thương của bạn được khuếch đại thêm trong 15 giây, nên trúng càng nhiều đứa càng đau. Áo Choàng Bay vừa gây sát thương vừa đưa bạn vào hoặc ra, Va Li Phù Thủy để né đòn rồi nổ. Đọa Đày rút máu cả cụm nhưng không tự kết liễu và không kích trang bị, vẫn phải dùng chiêu khác để dứt điểm.\n\nĐi lane: Mystic Burst cho Áo Choàng Bay và Va Li Phù Thủy nổ thêm. Cold Front lên sớm để làm chậm và rỉa máu. Extra Spirit lên Improved Spirit là nền của lối phép. Enchanter's Emblem thêm phép lúc còn nhiều máu. Mystic Expansion gắn vào Đọa Đày cho trùm rộng hơn. Mystic Vulnerability giảm kháng phép của cả cụm.\n\nGiữa trận: Compress Cooldown và Duration Extender gắn vào Mưa Đạn, chiêu có thường xuyên hơn và khuếch đại giữ lâu hơn. Tankbuster nổ thêm theo máu hiện tại. Majestic Leap để nhảy lên cao rồi Mưa Đạn xuống. Superior Cooldown cho cả bộ chiêu hồi nhanh. Spirit Lifesteal để hồi lại máu khi phải đánh giữa đám đông.\n\nCuối trận: Superior Duration và Greater Expansion cho Đọa Đày lâu hơn, rộng hơn. Spirit Burn, Boundless Spirit và Escalating Exposure dồn sát thương. Arctic Blast đóng băng cả cụm ngay trước Mưa Đạn. Transcendent Cooldown cho cả món bấm quay lại sớm. Pocket mỏng nên cần Ethereal Shift hoặc Cheat Death để sống qua lúc bị dồn.\n\nGiao tranh: Đứng cao, chờ địch dồn cụm. Áo Choàng Bay vào rồi bật Đọa Đày, bấm Cold Front làm chậm và Mưa Đạn lên cả đám để cộng dồn khuếch đại. Bị dồn thì trốn vào Va Li Phù Thủy, hết giờ nó nổ thêm một phát. Majestic Leap phải bấm trước khi vào, vì vừa bị tướng đánh là không dùng được.\n\nNâng kỹ năng: mở Áo Choàng Bay và lên bậc 1, mở Mưa Đạn và lên bậc 1, mở Va Li Phù Thủy, Mưa Đạn bậc 2, mở Đọa Đày. Sau đó Va Li Phù Thủy bậc 2, max Mưa Đạn, max Đọa Đày, max Va Li Phù Thủy, cuối cùng max Áo Choàng Bay.\nHết ô thì bán theo thứ tự: Enchanter's Emblem.\nKhông nên mua: món súng (Swift Striker, Toxic Bullets, Titanic Magazine), vì lối này gây sát thương bằng chiêu. Healbane, vì Đọa Đày bậc 3 đã chặn hẳn hồi máu. Stamina Mastery, vì Áo Choàng Bay đã lo phần vào ra.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      3970837787
+     ],
+     "imbue": {
+      "754480263": 0
+     },
+     "items": [
+      1998374645,
+      1976391348,
+      968099481,
+      3970837787,
+      754480263,
+      2081037738,
+      7409189
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép. Sau nâng lên Boundless Spirit.",
+      "754480263": "Phù phép vào Đọa Đày: vùng chiêu cuối rộng hơn, trúng nhiều đứa hơn.",
+      "968099481": "Thêm sức mạnh phép. Sau nâng lên Improved Spirit.",
+      "1976391348": "Bấm để tung luồng băng gây sát thương phép và làm chậm cả cụm. Sau nâng lên Arctic Blast.",
+      "1998374645": "Chiêu gây trên 80 sát thương nổ thêm 40 sát thương, Áo Choàng Bay từ bậc 1 là kích được. Sau nâng lên Tankbuster.",
+      "2081037738": "Sát thương phép làm địch giảm kháng phép, mọi chiêu sau đau hơn. Sau nâng lên Escalating Exposure.",
+      "3970837787": "Kháng phép, còn nhiều máu thì thêm sức mạnh phép và giảm hồi chiêu. Bán khi hết ô."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Compress Cooldown và Duration Extender gắn vào Mưa Đạn.",
+     "sell": [],
+     "imbue": {
+      "380806748": 1,
+      "2951612397": 0
+     },
+     "items": [
+      380806748,
+      2121044373,
+      3270001687,
+      600033864,
+      3261353684,
+      2951612397,
+      876563814
+     ],
+     "itemNotes": {
+      "380806748": "Phù phép vào Mưa Đạn: chiêu chính hồi nhanh hơn. Sau nâng lên Superior Cooldown.",
+      "600033864": "Bấm để phóng lên cao kèm lá chắn, rồi Mưa Đạn từ trên không.",
+      "876563814": "Hút 15% máu từ sát thương phép, kèm chút máu và sức mạnh phép. Mưa Đạn trúng cả cụm là hồi lại kha khá.",
+      "2121044373": "Nâng từ Mystic Burst: chiêu lớn gây thêm sát thương theo máu hiện tại, bỏ qua kháng phép.",
+      "2951612397": "Gắn vào Mưa Đạn: làm chậm và khuếch đại sát thương giữ lâu hơn, đủ để xả nốt các chiêu còn lại. Sau nâng lên Superior Duration.",
+      "3261353684": "Nâng từ Compress Cooldown: mọi chiêu hồi nhanh hơn."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2717651715,
+      1193964439,
+      343572757,
+      3812615317,
+      915014646,
+      2519598785,
+      2533252781,
+      3005970438,
+      2226497419,
+      2820116164,
+      3361811174,
+      951866250
+     ],
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương phép lên một đứa là nổ và thiêu đốt nó, kèm giảm hồi máu.",
+      "915014646": "Nâng từ Superior Cooldown: cả kỹ năng lẫn trang bị hồi nhanh hơn 25%, Arctic Blast và Ethereal Shift cũng về sớm.",
+      "1193964439": "Nâng từ Mystic Expansion: mọi chiêu và trang bị có tầm và vùng rộng hơn.",
+      "2519598785": "Nâng từ Improved Spirit: thêm nhiều sức mạnh phép.",
+      "2533252781": "Bấm để hóa hư không, miễn sát thương một lúc rồi được thêm phép, kháng phép và tốc chạy.",
+      "2717651715": "Mọi chiêu và trang bị kéo dài hơn, Đọa Đày đốt máu lâu hơn.",
+      "3005970438": "Nâng từ Mystic Vulnerability: mỗi lần gây sát thương phép là đứa đó ăn chiêu sau đau hơn. Đọa Đày không kích món này, Mưa Đạn và các chiêu khác thì có.",
+      "3361811174": "Ăn đòn chí mạng thì bất tử 4,5 giây thay vì chết, đủ để Áo Choàng Bay hoặc Va Li Phù Thủy đưa bạn ra.",
+      "3812615317": "Nâng từ Cold Front: luồng băng gây sát thương, đóng băng rồi làm chậm cả cụm."
+     }
+    }
+   ],
+   "ability_order": [
+    1,
+    1,
+    0,
+    0,
+    2,
+    0,
+    3,
+    2,
+    2,
+    0,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-29T19:39:26.587622+00:00"
+  },
+  {
+   "id": "566e8c11-f61d-4281-8909-3ee597fcba24",
+   "hero_id": 81,
+   "title": "★ Celeste Semi Tank· Gun/AP",
+   "summary": "Celeste lai trâu: đứng gần, xả chiêu xen kẽ bắn, hút máu phép và lá chắn để trụ lâu trong giao tranh. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Lối này bỏ bớt sát thương dồn để sống lâu hơn. Đứa nào dính Luồng Sáng Hút Hồn thì mỗi viên đạn bạn bắn vào gây thêm sát thương phép và giúp bạn hút máu phép, nên bắn cũng là một phần sát thương chính. Dao Găm Rực Rỡ tích cộng dồn cho chiêu đau hơn, bậc 3 còn cho bắn nhanh hơn. Lá chắn chống phép và chống đạn có từ sớm để bạn đứng được ở tầm gần.\n\nĐi lane: High-Velocity Rounds lên Opening Rounds để bắn rỉa trúng hơn và đau hơn. Mystic Expansion gắn vào Dao Găm Rực Rỡ cho vùng nổ rộng, Mystic Burst cho cú nổ đau thêm. Extra Regen và Grit để trụ. Kết lane bằng Spirit Shielding và Weapon Shielding, có cả hai là đứng đổi máu thoải mái hơn nhiều.\n\nGiữa trận: Torment Pulse tự đánh hai đứa gần nhất, đúng kiểu đứng giữa giao tranh. Spirit Lifesteal cộng với Luồng Sáng Hút Hồn cho hút máu phép dày hơn. Greater Expansion để Luồng Sáng với xa hơn và Dao Găm nổ rộng hơn. Superior Cooldown cho Lăng Kính Hộ Vệ quay lại sớm. Healbane để cắt hồi máu khi địch hồi nhiều.\n\nCuối trận: Spellslinger là món nối súng với phép: mỗi lần dùng chiêu hay bấm trang bị là bắn nhanh hơn. Spiritual Overflow thêm tốc bắn và hút máu phép khi bắn trúng tướng. Mystic Reverb gắn vào Dao Găm Rực Rỡ cho nổ lan, làm chậm và hút máu. Witchmail, Indomitable và Diviner's Kevlar giữ bạn sống giữa đám đông.\n\nGiao tranh: Thả Dao Găm Rực Rỡ vào cụm địch trước để lấy cộng dồn. Áp vào tầm Luồng Sáng Hút Hồn, chiếu trúng càng nhiều đứa càng tốt rồi bắn liên tục để hút máu. Địch dồn vào bạn thì bật Lăng Kính Hộ Vệ, chúng phá lá chắn là bị câm lặng. Ma Cầu Định Vị thả khi địch đứng gần nhau để nó nảy đủ lượt.\n\nNâng kỹ năng: mở Luồng Sáng Hút Hồn, mở Lăng Kính Hộ Vệ, mở Dao Găm Rực Rỡ và lên bậc 2, Luồng Sáng Hút Hồn bậc 1, mở Ma Cầu Định Vị. Sau đó max Luồng Sáng Hút Hồn, max Lăng Kính Hộ Vệ, max Dao Găm Rực Rỡ, cuối cùng max Ma Cầu Định Vị.\nHết ô thì bán theo thứ tự: Extra Regen, Mystic Burst, Opening Rounds.\nKhông nên mua: súng tầm xa (Long Range, Sharpshooter), vì Luồng Sáng Hút Hồn chỉ với tới tầm gần. Món đổi máu lấy sát thương (Glass Cannon), vì trừ máu tối đa là hỏng lối trâu. Món cận chiến (Spirit Strike, Melee Charge), vì Celeste không có chiêu nào để đấm.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Mystic Expansion gắn vào Dao Găm Rực Rỡ. Spirit Shielding và Weapon Shielding là phần trâu của lối này. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276,
+      2064029594,
+      1998374645
+     ],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      2829638276,
+      3077079169,
+      1998374645,
+      754480263,
+      1672893796,
+      2064029594,
+      112198670,
+      805079544
+     ],
+     "itemNotes": {
+      "112198670": "Nâng từ Grit: ăn nhiều sát thương phép là có lá chắn, kèm kháng phép. Đi cặp với Weapon Shielding làm phần trâu của lối này, giữ tới cuối trận.",
+      "754480263": "Gắn vào Dao Găm Rực Rỡ cho vùng nổ rộng, dễ trúng cả cụm.",
+      "805079544": "Nâng từ Grit: kháng đạn, bị bắn nhiều trong chốc lát là có lá chắn. Cần sớm vì lối này đứng gần để bắn.",
+      "1672893796": "Khiên bấm tay khi bị dồn bất ngờ.",
+      "1998374645": "Mỗi cú Dao Găm Rực Rỡ đủ to là nổ thêm, cấu máu từ sớm. Bán khi hết ô.",
+      "2064029594": "Nâng từ High-Velocity Rounds: bắn đau hơn vào đứa còn trên nửa máu, kèm chút sức mạnh phép. Bán khi hết ô.",
+      "2829638276": "Hồi máu rẻ để trụ lane đầu trận. Bán khi hết ô.",
+      "3077079169": "Đạn bay nhanh hơn 45%, bắn rỉa dễ trúng hơn hẳn vì đạn Celeste vốn chậm. Sau nâng lên Opening Rounds."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Torment Pulse và Spirit Lifesteal là trục để đứng lâu trong giao tranh.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2603935618,
+      395944548,
+      876563814,
+      1193964439,
+      3261353684
+     ],
+     "itemNotes": {
+      "395944548": "Tự động đánh hai kẻ gần nhất, thêm sát thương lan quanh mình.",
+      "876563814": "Hút máu phép cộng thêm hút máu từ luồng sáng, đứng giao tranh lâu hơn.",
+      "1193964439": "Mọi chiêu phủ rộng hơn, mốc lớn giữa trận.",
+      "2603935618": "Cắt hồi máu sớm khi gặp đội hồi máu.",
+      "3261353684": "Mọi chiêu hồi nhanh hơn 20%. Lăng Kính Hộ Vệ và Luồng Sáng Hút Hồn quay lại sớm là trâu thêm, sau này còn nuôi cộng dồn Spellslinger."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải. Mystic Reverb gắn vào Dao Găm Rực Rỡ.",
+     "sell": [],
+     "imbue": {
+      "3577481646": 2
+     },
+     "items": [
+      3028234315,
+      2221211450,
+      3577481646,
+      2226497419,
+      951866250,
+      2820116164
+     ],
+     "itemNotes": {
+      "951866250": "Lần bị khống chế kế tiếp tự giải, kèm lá chắn và giảm hồi chiêu.",
+      "2221211450": "Mỗi lần dùng chiêu hay trang bị là bắn nhanh và nạp đạn nhanh hơn, cộng dồn tới 6 lần. Bắn càng nhiều thì Luồng Sáng Hút Hồn càng hút được nhiều máu.",
+      "2226497419": "Nâng từ Spirit Lifesteal: bắn trúng tướng là tăng tốc bắn, sức mạnh phép và hút máu phép.",
+      "2820116164": "Thả Ma Cầu Định Vị là có ngay lá chắn 1.000 và thêm sức mạnh phép trong 20 giây. Mở giao tranh bằng chiêu cuối rồi lao vào bắn.",
+      "3028234315": "Bị chiêu trúng là chiêu của bạn hồi nhanh hơn, kèm kháng phép.",
+      "3577481646": "Gắn vào Dao Găm Rực Rỡ: trúng là hút máu, làm chậm, rồi nổ lan một nửa sát thương ra địch xung quanh. Trúng cả cụm thì hồi rất khá."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3491236900,
+      3361811174
+     ],
+     "itemNotes": {
+      "3361811174": "Kháng đạn và thêm máu. Ăn đòn chết thì bất tử 4,5 giây, đủ để lùi ra hoặc thả nốt chiêu.",
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng của đạn. Đội địch toàn súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      1955841979,
+      2533252781
+     ],
+     "itemNotes": {
+      "1955841979": "Lần ăn sát thương phép lớn tiếp theo bị giảm rất mạnh.",
+      "2163598980": "Kháng phép. Mua khi hay chết vì chiêu.",
+      "2533252781": "Bấm để miễn mọi sát thương trong 4 giây, xong còn thêm kháng phép, sức mạnh phép và tốc chạy. Canh lúc địch dồn chiêu mà bấm."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1047818222,
+      3731635960,
+      1644605047,
+      3357231760
+     ],
+     "itemNotes": {
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua khi bị khống chế nhiều.",
+      "1644605047": "Dính choáng, trói, câm lặng là có lá chắn ngay.",
+      "3357231760": "Nâng từ Debuff Reducer: bấm để miễn choáng, câm lặng, trói, tước vũ khí trong 5,5 giây. Bấm trước khi áp sát, đã bị choáng thì không bấm được.",
+      "3731635960": "Bấm để xoá hiệu ứng xấu (làm chậm, câm lặng, trói), kèm hồi máu."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    0,
+    3,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    3
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-23T14:27:58.417874+00:00"
+  },
+  {
+   "id": "b8a0fbc1-9701-4f14-b6e3-8d8c24301aea",
+   "hero_id": 81,
+   "title": "Celeste Phép Bùng Nổ · AP Burst",
+   "summary": "Celeste dồn phép: thả Dao Găm Rực Rỡ vào cụm địch để tích cộng dồn, rồi mọi chiêu sau đều đau hơn. Chiêu hồi nhanh, xả liên tục từ tầm vừa. Ba khung Đầu, Giữa, Cuối trận, mua từ trái sang phải.",
+   "notes": "Ý đồ: Celeste dồn phép sống bằng chiêu. Mỗi tướng trúng Dao Găm Rực Rỡ cho bạn một cộng dồn tăng sát thương phép, tối đa 6 và giữ được 30 giây. Có cộng dồn rồi thì Luồng Sáng Hút Hồn và Ma Cầu Định Vị đều đau hơn. Đồ dồn vào ba việc: thêm lượt Dao Găm, chiêu hồi nhanh và địch yếu kháng phép. Không cần trâu nhiều, đứng tầm vừa mà xả.\n\nĐi lane: High-Velocity Rounds rồi Opening Rounds để bắn rỉa, vì đạn của Celeste bay chậm. Mystic Expansion gắn vào Dao Găm Rực Rỡ cho vùng nổ rộng, Extra Charge cho thêm một lượt, Mystic Burst cho cú nổ đau thêm. Extra Regen và Grit để trụ. Sau đó nhìn địch mà lên đồ đỡ: Spirit Shielding khi bị dồn chiêu, Weapon Shielding khi bị bắn nhiều, Reactive Barrier khi hay bị choáng, trói.\n\nGiữa trận: Extra Spirit và Improved Spirit cho mọi chiêu đau hơn. Rapid Recharge là món đổi nhịp: Dao Găm Rực Rỡ thêm hai lượt, tích cộng dồn rất nhanh. Greater Expansion cho chiêu phủ rộng hơn, Superior Cooldown cho chiêu quay lại sớm. Mystic Vulnerability bào kháng phép, Tankbuster phạt mấy đứa nhiều máu.\n\nCuối trận: Escalating Exposure trước: bạn xả nhiều chiêu nhỏ liên tục nên cộng dồn lên rất nhanh. Boundless Spirit cho mọi chiêu to ra, Spirit Burn đốt đứa nào ăn đủ một loạt chiêu. Refresher để thả Ma Cầu Định Vị hai lần trong một pha. Transcendent Cooldown giảm hồi chiêu thêm nữa, tính cả trang bị.\n\nGiao tranh: Dao Găm Rực Rỡ nổ trễ hơn một giây, nên thả vào chỗ địch sắp chạy tới hoặc đang bị đồng đội giữ. Có cộng dồn rồi thì Luồng Sáng Hút Hồn vào đứa gần nhất và bắn nó để hút máu phép. Địch dồn cụm thì phóng Ma Cầu Định Vị cho nảy qua nảy lại. Bị áp sát thì bật Lăng Kính Hộ Vệ: địch phá lá chắn là cả đám quanh bạn bị câm lặng.\n\nNâng kỹ năng: mở Luồng Sáng Hút Hồn, mở Dao Găm Rực Rỡ và lên bậc 1, mở Lăng Kính Hộ Vệ, Dao Găm Rực Rỡ bậc 2, Lăng Kính Hộ Vệ bậc 1, mở Ma Cầu Định Vị. Sau đó max Lăng Kính Hộ Vệ, Luồng Sáng Hút Hồn bậc 2, max Dao Găm Rực Rỡ, max Ma Cầu Định Vị, cuối cùng max Luồng Sáng Hút Hồn.\nHết ô thì bán theo thứ tự: Extra Regen, Spirit Shielding.\nKhông nên mua: món súng thuần (Burst Fire, Lucky Shot, Toxic Bullets), vì lối này gây sát thương bằng chiêu, bắn chỉ để rỉa. Món cận chiến (Spirit Strike, Melee Charge), vì Celeste đứng tầm vừa thả chiêu chứ không áp sát.",
+   "item_groups": [
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 0,
+     "id": "lane",
+     "name": "Đầu trận",
+     "note": "Mua từ trái sang phải. Mystic Expansion gắn vào Dao Găm Rực Rỡ. Spirit Shielding, Weapon Shielding, Reactive Barrier đều nâng từ Grit, gặp địch kiểu nào thì ưu tiên món đó. Giỏ đỏ: bán khi hết ô.",
+     "sell": [
+      2829638276,
+      112198670
+     ],
+     "imbue": {
+      "754480263": 2
+     },
+     "items": [
+      2829638276,
+      3077079169,
+      1998374645,
+      754480263,
+      3776945997,
+      1672893796,
+      2064029594,
+      112198670,
+      805079544,
+      1644605047
+     ],
+     "itemNotes": {
+      "112198670": "Có khiên khi ăn phép dồn, sống qua pha cấu ở lane. Bán khi hết ô.",
+      "754480263": "Gắn vào Dao Găm Rực Rỡ cho vùng nổ rộng, dễ trúng cả cụm.",
+      "805079544": "Nâng từ Grit: kháng đạn, bị bắn nhiều trong chốc lát là có lá chắn. Mua khi lane đối diện bắn rát.",
+      "1644605047": "Nâng từ Grit: bị choáng, trói, câm lặng là có lá chắn ngay. Celeste mỏng nên dính khống chế là dễ chết. Sau nâng lên Indomitable.",
+      "1672893796": "Khiên bấm tay khi bị dồn bất ngờ.",
+      "1998374645": "Mỗi cú Dao Găm Rực Rỡ đủ to là nổ thêm, cấu máu từ sớm.",
+      "2064029594": "Nâng từ High-Velocity Rounds: bắn đau hơn vào đứa còn trên nửa máu, kèm chút sức mạnh phép. Hợp để rỉa trước khi thả Dao Găm Rực Rỡ.",
+      "2829638276": "Hồi máu rẻ để trụ lane đầu trận. Bán khi hết ô.",
+      "3077079169": "Đạn bay nhanh hơn 45%, bắn rỉa dễ trúng hơn hẳn vì đạn Celeste vốn chậm. Sau nâng lên Opening Rounds.",
+      "3776945997": "Dao Găm Rực Rỡ thêm một lượt, tích cộng dồn nhanh hơn. Sau nâng lên Rapid Recharge."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 7,
+     "id": "mid",
+     "name": "Giữa trận",
+     "note": "Mua từ trái sang phải. Mystic Vulnerability sau nâng lên Escalating Exposure.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      968099481,
+      7409189,
+      787198704,
+      1193964439,
+      2121044373,
+      2081037738,
+      3261353684
+     ],
+     "itemNotes": {
+      "7409189": "Nâng từ Extra Spirit: thêm sức mạnh phép cho mọi chiêu, lá chắn của Lăng Kính Hộ Vệ cũng dày hơn. Sau nâng lên Boundless Spirit.",
+      "787198704": "Nâng từ Extra Charge: Dao Găm Rực Rỡ thêm hai lượt và lượt hồi nhanh hơn. Thả liền mấy phát là đầy cộng dồn.",
+      "968099481": "Sức mạnh phép rẻ, chiêu nào cũng được lợi. Sau nâng lên Improved Spirit.",
+      "1193964439": "Mọi chiêu phủ rộng hơn, mốc lớn giữa trận.",
+      "2081037738": "Chiêu trúng là địch giảm kháng phép, cả đội ăn theo.",
+      "2121044373": "Mỗi cú nổ to là đau thêm và xuyên kháng phép.",
+      "3261353684": "Mọi chiêu hồi nhanh hơn, xả chiêu liên tục."
+     }
+    },
+    {
+     "h": 7,
+     "w": 12,
+     "x": 0,
+     "y": 14,
+     "id": "late",
+     "name": "Cuối trận",
+     "note": "Đủ tiền là mua ngay, trái sang phải.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3005970438,
+      2519598785,
+      677738769,
+      343572757,
+      915014646
+     ],
+     "itemNotes": {
+      "343572757": "Dồn đủ sát thương phép là địch nổ, cháy và bị giảm hồi máu.",
+      "677738769": "Bấm để làm mới mọi chiêu: thả Ma Cầu Định Vị hai lần trong một pha, Dao Găm Rực Rỡ cũng đầy lượt. Hồi rất lâu nên để dành cho pha lớn.",
+      "915014646": "Nâng từ Superior Cooldown: chiêu và trang bị đều hồi nhanh hơn 25%, Refresher cũng quay lại sớm hơn.",
+      "2519598785": "Tăng mạnh sức mạnh phép, mọi chiêu đau hơn.",
+      "3005970438": "Nâng từ Mystic Vulnerability: đánh phép càng lâu, địch càng ăn thêm sát thương phép. Món chính của lối dồn phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 0,
+     "y": 21,
+     "id": "bulletres",
+     "name": "Chống súng",
+     "note": "Địch nhiều tướng súng, bạn hay chết vì đạn.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      3491236900
+     ],
+     "itemNotes": {
+      "3491236900": "Có tỉ lệ làm lệch hẳn viên đạn hoặc chặn hiệu ứng khi trúng của đạn. Đội địch toàn súng thì lên."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 4,
+     "y": 21,
+     "id": "spiritres",
+     "name": "Chống phép",
+     "note": "Địch nhiều tướng phép, bạn hay chết vì chiêu.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      2163598980,
+      3028234315,
+      1955841979,
+      951866250
+     ],
+     "itemNotes": {
+      "951866250": "Nâng từ Reactive Barrier: thêm kháng phép, lần bị choáng, trói, câm lặng kế tiếp tự giải kèm lá chắn. Mua khi địch dùng chiêu khống chế rồi mới dồn sát thương.",
+      "1955841979": "Lần ăn sát thương phép lớn tiếp theo bị giảm rất mạnh.",
+      "2163598980": "Kháng phép. Mua khi hay chết vì chiêu.",
+      "3028234315": "Bị chiêu trúng là chiêu của bạn hồi nhanh hơn, kèm kháng phép."
+     }
+    },
+    {
+     "h": 7,
+     "w": 4,
+     "x": 8,
+     "y": 21,
+     "id": "cleanse",
+     "name": "Chống khống chế",
+     "note": "Bị choáng, trói, làm chậm liên tục. Món bấm được thì bấm ngay lúc dính.",
+     "sell": [],
+     "imbue": {},
+     "items": [
+      1414025773,
+      3731635960,
+      1047818222
+     ],
+     "itemNotes": {
+      "1047818222": "Mọi hiệu ứng xấu ngắn lại. Rẻ, mua khi bị khống chế nhiều.",
+      "1414025773": "Gạt đòn đúng lúc là chặn cả sát thương lẫn hiệu ứng của chiêu, kèm hồi máu và sức mạnh phép. Hợp khi địch có một chiêu dễ đoán hay nhắm vào bạn.",
+      "3731635960": "Bấm để xoá hiệu ứng xấu (làm chậm, câm lặng, trói), kèm hồi máu."
+     }
+    }
+   ],
+   "ability_order": [
+    0,
+    2,
+    2,
+    1,
+    2,
+    1,
+    3,
+    1,
+    1,
+    0,
+    0,
+    2,
+    3,
+    3,
+    3,
+    0
+   ],
+   "is_published": true,
+   "created_at": "2026-12-02T03:32:02.649325+00:00",
+   "updated_at": "2026-12-23T12:14:20.387516+00:00"
+  }
+ ]
+}
